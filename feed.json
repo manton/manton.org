@@ -7,6 +7,71 @@
 	"items": [
 		
 			{
+				"id": "http://manton.micro.blog/2026/12/01/browsing-the-filmography-for-michael.html",
+				
+				"content_html": "<p>Browsing the filmography for Michael Caine. It&rsquo;s ridiculously long. What a career, lots of favorites in there. And it&rsquo;s the season for a rewatch of Muppet Christmas Carol. Rest in peace.</p>\n",
+				"content_text": "Browsing the filmography for Michael Caine. It's ridiculously long. What a career, lots of favorites in there. And it's the season for a rewatch of Muppet Christmas Carol. Rest in peace.\n",
+				"date_published": "2026-12-01T11:37:54-06:00",
+				"url": "https://www.manton.org/2026/12/01/browsing-the-filmography-for-michael.html"
+			},
+			{
+				"id": "http://manton.micro.blog/2026/12/01/manual-play-is-a-clever.html",
+				
+				"content_html": "<p><a href=\"https://manualplay.com/\">Manual Play</a> is a clever idea: discover music by following RSS feeds, then it matches up the song in Apple Music for playback. We need more apps like this built on the open web.</p>\n",
+				"content_text": "[Manual Play](https://manualplay.com/) is a clever idea: discover music by following RSS feeds, then it matches up the song in Apple Music for playback. We need more apps like this built on the open web.\n",
+				"date_published": "2026-12-01T09:25:00-06:00",
+				"url": "https://www.manton.org/2026/12/01/manual-play-is-a-clever.html"
+			},
+			{
+				"id": "http://manton.micro.blog/2026/12/01/i-guessed-i-joined-the.html",
+				
+				"content_html": "<p>I guessed I joined the U2 tickets presale too late. 6400 people in front of me in the queue. 🙁</p>\n",
+				"content_text": "I guessed I joined the U2 tickets presale too late. 6400 people in front of me in the queue. 🙁\n",
+				"date_published": "2026-12-01T09:03:02-06:00",
+				"url": "https://www.manton.org/2026/12/01/i-guessed-i-joined-the.html"
+			},
+			{
+				"id": "http://manton.micro.blog/2026/12/01/ive-extended-the-surprise-domain.html",
+				
+				"content_html": "<p>I&rsquo;ve extended the surprise domain name sale for one more day. Get a new domain name or transfer one for $9 on Micro.blog today. Just for .com, .org, and .net. Happy blogging!</p>\n",
+				"content_text": "I've extended the surprise domain name sale for one more day. Get a new domain name or transfer one for $9 on Micro.blog today. Just for .com, .org, and .net. Happy blogging!\n",
+				"date_published": "2026-12-01T08:59:48-06:00",
+				"url": "https://www.manton.org/2026/12/01/ive-extended-the-surprise-domain.html"
+			},
+			{
+				"id": "http://manton.micro.blog/2026/11/30/the-new-cryptography-incident-review.html",
+				
+				"content_html": "<p>The new Cryptography Incident Review Group site that was spun up over the weekend in anticipation of Anthropic’s crypto breakthrough <a href=\"https://cirg.org/statements/1/\">now has a post about it</a>. The rumor spread way out of control… I even saw it mentioned on CNN earlier. Turns out this has no impact on current systems. Yay! 🤪</p>\n",
+				"content_text": "The new Cryptography Incident Review Group site that was spun up over the weekend in anticipation of Anthropic’s crypto breakthrough [now has a post about it](https://cirg.org/statements/1/). The rumor spread way out of control… I even saw it mentioned on CNN earlier. Turns out this has no impact on current systems. Yay! 🤪\n",
+				"date_published": "2026-11-30T20:51:00-06:00",
+				"url": "https://www.manton.org/2026/11/30/the-new-cryptography-incident-review.html"
+			},
+			{
+				"id": "http://manton.micro.blog/2026/11/30/todays-ai-safety-posts.html",
+				"title": "Today's AI safety posts",
+				"content_html": "<p>Two new blog posts on AI safety today. First <a href=\"https://darioamodei.com/post/we-must-pace-the-frontier-part-2\">from Dario Amodei</a>. I thought this part was interesting:</p>\n<blockquote>\n<p>For the first 14 days after training each model that advances the frontier of capabilities, we will not apply that model to research aimed at improving the capabilities of future AI models. This is much shorter than the 60+ day period I refer to above. But even a limited delay is enough to prevent the tightest version of the RSI loop (where a new model immediately starts improving the next) and give human researchers more time to study a new model before it contributes to the next one.</p>\n</blockquote>\n<p>As he notes, 14 days isn&rsquo;t very long, but I think it would be effective at limiting the &ldquo;recursive&rdquo; part of recursive self-improvement. AI can be used as a tool for model development, but it shouldn&rsquo;t be used in a runaway loop that accelerates without review.</p>\n<p>Next up, Sam Altman and Greg Brockman, in <a href=\"https://openai.com/index/people-must-remain-in-control-of-the-future/\">a much shorter blog post</a>:</p>\n<blockquote>\n<p>First, there should be evolving limits on how smart superintelligence becomes relative to people. Even if we succeed in building perfectly aligned AI, something vastly beyond our understanding may also be beyond our control. These limits can evolve as confidence in safety, security, and alignment techniques increases and as human capabilities grow.</p>\n</blockquote>\n<p>They also write about OpenAI&rsquo;s pause on training this year and sharing the perplexity of each model, something they clearly want Anthropic to do as well.</p>\n<p>My takeaway from both of these posts is that Dario is more concerned with how <em>fast</em> AI advances, making sure it can be well aligned with human values along the way. Sam and Greg are focused more on <em>how much smarter</em> than us AI should be allowed to get.</p>\n",
+				"content_text": "Two new blog posts on AI safety today. First [from Dario Amodei](https://darioamodei.com/post/we-must-pace-the-frontier-part-2). I thought this part was interesting:\n\n> For the first 14 days after training each model that advances the frontier of capabilities, we will not apply that model to research aimed at improving the capabilities of future AI models. This is much shorter than the 60+ day period I refer to above. But even a limited delay is enough to prevent the tightest version of the RSI loop (where a new model immediately starts improving the next) and give human researchers more time to study a new model before it contributes to the next one.\n\nAs he notes, 14 days isn't very long, but I think it would be effective at limiting the \"recursive\" part of recursive self-improvement. AI can be used as a tool for model development, but it shouldn't be used in a runaway loop that accelerates without review.\n\nNext up, Sam Altman and Greg Brockman, in [a much shorter blog post](https://openai.com/index/people-must-remain-in-control-of-the-future/):\n\n> First, there should be evolving limits on how smart superintelligence becomes relative to people. Even if we succeed in building perfectly aligned AI, something vastly beyond our understanding may also be beyond our control. These limits can evolve as confidence in safety, security, and alignment techniques increases and as human capabilities grow.\n\nThey also write about OpenAI's pause on training this year and sharing the perplexity of each model, something they clearly want Anthropic to do as well.\n\nMy takeaway from both of these posts is that Dario is more concerned with how _fast_ AI advances, making sure it can be well aligned with human values along the way. Sam and Greg are focused more on _how much smarter_ than us AI should be allowed to get.\n",
+				"date_published": "2026-11-30T15:15:31-06:00",
+				"url": "https://www.manton.org/2026/11/30/todays-ai-safety-posts.html",
+				"tags": ["Essays","Artificial Intelligence"]
+			},
+			{
+				"id": "http://manton.micro.blog/2026/11/30/ive-improved-the-markdown-everywhere.html",
+				
+				"content_html": "<p>I&rsquo;ve improved the <strong>Markdown everywhere!</strong> plug-in for Micro.blog to use Markdown image references instead of HTML img tags. Works better with apps that are strict about Markdown. You can see how it looks with <a href=\"https://demo.bonbonweb.org/?url=https%3A%2F%2Fwww.manton.org%2Findex.md\">my home page in BonBon</a>.</p>\n",
+				"content_text": "I've improved the **Markdown everywhere!** plug-in for Micro.blog to use Markdown image references instead of HTML img tags. Works better with apps that are strict about Markdown. You can see how it looks with [my home page in BonBon](https://demo.bonbonweb.org/?url=https%3A%2F%2Fwww.manton.org%2Findex.md).\n",
+				"date_published": "2026-11-30T13:20:48-06:00",
+				"url": "https://www.manton.org/2026/11/30/ive-improved-the-markdown-everywhere.html"
+			},
+			{
+				"id": "http://manton.micro.blog/2026/11/30/released-a-new-version-of.html",
+				
+				"content_html": "<p>Released a new version of <a href=\"https://epilogue.micro.blog/\">Epilogue</a> today with some little improvements. I think the app is getting quite good. I also deployed a server change that will allow us to speed up and expand book search. If you&rsquo;re using Epilogue, anything still missing or annoying?</p>\n",
+				"content_text": "Released a new version of [Epilogue](https://epilogue.micro.blog/) today with some little improvements. I think the app is getting quite good. I also deployed a server change that will allow us to speed up and expand book search. If you're using Epilogue, anything still missing or annoying?\n",
+				"date_published": "2026-11-30T10:50:59-06:00",
+				"url": "https://www.manton.org/2026/11/30/released-a-new-version-of.html"
+			},
+			{
 				"id": "http://manton.micro.blog/2026/11/30/surprise-sale-today-only-for.html",
 				
 				"content_html": "<p>Surprise sale! Today only for .com, .org, and .net, register or transfer a domain name for $9. Domain hosting and management is included with any Micro.blog subscription. I&rsquo;ve also added a better keyword search to find a domain name.</p>\n",
@@ -33,8 +98,8 @@
 			{
 				"id": "http://manton.micro.blog/2026/11/29/back-to-elgin-for-the.html",
 				
-				"content_html": "<p>Back to Elgin for the first time in a few years, getting a tree. 🎄</p>\n<img src=\"uploads/2026/6fdf4f19-89c4-44cf-a84e-cc81ffca2136.jpg\" width=\"600\" height=\"600\" alt=\"\">\n",
-				"content_text": "Back to Elgin for the first time in a few years, getting a tree. 🎄\n\n<img src=\"uploads/2026/6fdf4f19-89c4-44cf-a84e-cc81ffca2136.jpg\" width=\"600\" height=\"600\" alt=\"\">\n",
+				"content_html": "<p>Back to Elgin for the first time in a few years, getting a tree. 🎄</p>\n<img src=\"https://cdn.uploads.micro.blog/10/2026/6fdf4f19-89c4-44cf-a84e-cc81ffca2136.jpg\" width=\"600\" height=\"600\" alt=\"\">\n",
+				"content_text": "Back to Elgin for the first time in a few years, getting a tree. 🎄\n\n<img src=\"https://cdn.uploads.micro.blog/10/2026/6fdf4f19-89c4-44cf-a84e-cc81ffca2136.jpg\" width=\"600\" height=\"600\" alt=\"\">\n",
 				"date_published": "2026-11-29T12:41:36-06:00",
 				"url": "https://www.manton.org/2026/11/29/back-to-elgin-for-the.html",
 				"tags": ["Photos"]
