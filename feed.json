@@ -7,6 +7,106 @@
 	"items": [
 		
 			{
+				"id": "http://manton.micro.blog/2026/12/02/in-other-mastodon-news-i.html",
+				
+				"content_html": "<p>In other Mastodon news, I decided to take a fresh look at showing followers-only ActivityPub posts in the Micro.blog timeline. It&rsquo;s weird since Micro.blog really wants almost everything to be on blogs and the web. That&rsquo;s the whole point, blogs! But I&rsquo;m testing the change and it should ship tomorrow.</p>\n",
+				"content_text": "In other Mastodon news, I decided to take a fresh look at showing followers-only ActivityPub posts in the Micro.blog timeline. It's weird since Micro.blog really wants almost everything to be on blogs and the web. That's the whole point, blogs! But I'm testing the change and it should ship tomorrow.\n",
+				"date_published": "2026-12-02T11:41:18-06:00",
+				"url": "https://www.manton.org/2026/12/02/in-other-mastodon-news-i.html"
+			},
+			{
+				"id": "http://manton.micro.blog/2026/12/02/back-in-august-i-blogged.html",
+				
+				"content_html": "<p>Back <a href=\"https://www.manton.org/2026/08/21/macstories-and-x.html\">in August</a>, I blogged about the MacStories team and X. I tried to zoom out to the big picture of not driving people away from open platforms. Unfortunately no luck. <a href=\"https://x.com/viticci/status/2126431472881897737\">See screenshot on X last week</a> from Federico Viticci.</p>\n<p>We&rsquo;ve gotta find ways to disagree about AI without being jerks to each other.</p>\n",
+				"content_text": "Back [in August](https://www.manton.org/2026/08/21/macstories-and-x.html), I blogged about the MacStories team and X. I tried to zoom out to the big picture of not driving people away from open platforms. Unfortunately no luck. [See screenshot on X last week](https://x.com/viticci/status/2126431472881897737) from Federico Viticci.\n\nWe've gotta find ways to disagree about AI without being jerks to each other.\n",
+				"date_published": "2026-12-02T10:20:00-06:00",
+				"url": "https://www.manton.org/2026/12/02/back-in-august-i-blogged.html",
+				"tags": ["Artificial Intelligence"]
+			},
+			{
+				"id": "http://manton.micro.blog/2026/12/02/congrats-to-the-mastodon-folks.html",
+				
+				"content_html": "<p>Congrats to the Mastodon folks on <a href=\"https://blog.joinmastodon.org/2026/12/mastodon-5.0/\">releasing 5.0</a>. Lots of good UI tweaks. This stood out to me as maybe too opinionated, and too at odds with the open web, but I expect it will resonate with many users:</p>\n<blockquote>\n<p>The default robots.txt file has been updated to forbid indexing by the major AI crawlers.</p>\n</blockquote>\n",
+				"content_text": "Congrats to the Mastodon folks on [releasing 5.0](https://blog.joinmastodon.org/2026/12/mastodon-5.0/). Lots of good UI tweaks. This stood out to me as maybe too opinionated, and too at odds with the open web, but I expect it will resonate with many users:\n\n> The default robots.txt file has been updated to forbid indexing by the major AI crawlers.\n",
+				"date_published": "2026-12-02T10:15:00-06:00",
+				"url": "https://www.manton.org/2026/12/02/congrats-to-the-mastodon-folks.html",
+				"tags": ["Artificial Intelligence"]
+			},
+			{
+				"id": "http://manton.micro.blog/2026/12/02/i-wonder-if-anastasia-the.html",
+				
+				"content_html": "<p>I wonder if Anastasia the musical will ever get another chance. That&rsquo;s one I would&rsquo;ve liked to see on Broadway. Looks like there have been some international runs. 🎭</p>\n",
+				"content_text": "I wonder if Anastasia the musical will ever get another chance. That's one I would've liked to see on Broadway. Looks like there have been some international runs. 🎭\n",
+				"date_published": "2026-12-02T09:45:00-06:00",
+				"url": "https://www.manton.org/2026/12/02/i-wonder-if-anastasia-the.html"
+			},
+			{
+				"id": "http://manton.micro.blog/2026/12/02/a-couple-months-ago-i.html",
+				
+				"content_html": "<p>A couple months ago, I blogged about using single pinned AI threads per project. I wasn&rsquo;t sure if I would stick with it, but I have. Here&rsquo;s a screenshot of how I use it. My dot at the top gets everything that isn&rsquo;t related to a project.</p>\n<p>Much cleaner than managing your own threads.</p>\n<img src=\"uploads/2026/paste-7f483e82.png\" alt=\"Screenshot of projects list in Codex desktop app.\">\n",
+				"content_text": "A couple months ago, I blogged about using single pinned AI threads per project. I wasn't sure if I would stick with it, but I have. Here's a screenshot of how I use it. My dot at the top gets everything that isn't related to a project.\n\nMuch cleaner than managing your own threads.\n\n<img src=\"uploads/2026/paste-7f483e82.png\" alt=\"Screenshot of projects list in Codex desktop app.\">\n",
+				"date_published": "2026-12-02T09:23:21-06:00",
+				"url": "https://www.manton.org/2026/12/02/a-couple-months-ago-i.html",
+				"tags": ["Photos"]
+			},
+			{
+				"id": "http://manton.micro.blog/2026/12/02/for-chatgpt-fans-dots-are.html",
+				
+				"content_html": "<p>For ChatGPT fans, dots are rolling out to the Plus plan. You can essentially put any dumb questions, brainstorming, or writing feedback to your dot. Much simpler and more useful to keep track of.</p>\n<p>It has taken months for OpenAI to start to consolidate their confusing UI. They are almost there.</p>\n",
+				"content_text": "For ChatGPT fans, dots are rolling out to the Plus plan. You can essentially put any dumb questions, brainstorming, or writing feedback to your dot. Much simpler and more useful to keep track of.\n\nIt has taken months for OpenAI to start to consolidate their confusing UI. They are almost there.\n",
+				"date_published": "2026-12-02T09:18:58-06:00",
+				"url": "https://www.manton.org/2026/12/02/for-chatgpt-fans-dots-are.html"
+			},
+			{
+				"id": "http://manton.micro.blog/2026/12/02/submitting-a-new-version-of.html",
+				
+				"content_html": "<p>Submitting a new version of <a href=\"https://epilogue.micro.blog/\">Epilogue</a> today, with minor new features and also some refinements on Android. Feels good to give Android a little more attention.</p>\n<img src=\"https://cdn.uploads.micro.blog/10/2026/paste-28e8ea7f.png\" alt=\"Two screenshots showing Movies watched lists and Discover books grid.\">\n",
+				"content_text": "Submitting a new version of [Epilogue](https://epilogue.micro.blog/) today, with minor new features and also some refinements on Android. Feels good to give Android a little more attention.\n\n<img src=\"https://cdn.uploads.micro.blog/10/2026/paste-28e8ea7f.png\" alt=\"Two screenshots showing Movies watched lists and Discover books grid.\">\n",
+				"date_published": "2026-12-02T09:01:30-06:00",
+				"url": "https://www.manton.org/2026/12/02/submitting-a-new-version-of.html",
+				"tags": ["Photos"]
+			},
+			{
+				"id": "http://manton.micro.blog/2026/12/01/at-proto-spaces-is-now.html",
+				
+				"content_html": "<p>AT Proto Spaces <a href=\"https://atproto.com/blog/the-spaces-public-beta-is-now-live\">is now in public beta</a>. So much happening, I&rsquo;ve barely been able to keep up with it:</p>\n<blockquote>\n<p>Spaces expands the open social internet by introducing a way to build applications that let anyone share data with any group of people, rather than the entire public internet. A space can be as personal as a journal or as large as a community of thousands or even millions of people.</p>\n</blockquote>\n<p>I&rsquo;m not sure where to integrate this yet. Micro.blog has always been about public blog posts, and sometimes we haven&rsquo;t been able to do feature requests that rely on more private-ish data.</p>\n",
+				"content_text": "AT Proto Spaces [is now in public beta](https://atproto.com/blog/the-spaces-public-beta-is-now-live). So much happening, I've barely been able to keep up with it:\n\n> Spaces expands the open social internet by introducing a way to build applications that let anyone share data with any group of people, rather than the entire public internet. A space can be as personal as a journal or as large as a community of thousands or even millions of people.\n\nI'm not sure where to integrate this yet. Micro.blog has always been about public blog posts, and sometimes we haven't been able to do feature requests that rely on more private-ish data.\n",
+				"date_published": "2026-12-01T16:45:49-06:00",
+				"url": "https://www.manton.org/2026/12/01/at-proto-spaces-is-now.html"
+			},
+			{
+				"id": "http://manton.micro.blog/2026/12/01/more-about-the-muse-charm.html",
+				
+				"content_html": "<p>More about the Muse Charm in <a href=\"https://www.bloomberg.com/news/articles/2026-12-01/meta-muse-charm-review-299-ai-gadget-is-poised-to-rival-smartphone\">Mark Gurman&rsquo;s review</a>:</p>\n<blockquote>\n<p>The Charm nevertheless feels like a precursor to a broader range of devices that could eventually replace a smartphone&hellip;</p>\n</blockquote>\n<p>If it was an open or hackable device, not tied to Meta, I&rsquo;d be interested. It also sounds a little half-baked still.</p>\n",
+				"content_text": "More about the Muse Charm in [Mark Gurman's review](https://www.bloomberg.com/news/articles/2026-12-01/meta-muse-charm-review-299-ai-gadget-is-poised-to-rival-smartphone):\n\n> The Charm nevertheless feels like a precursor to a broader range of devices that could eventually replace a smartphone...\n\nIf it was an open or hackable device, not tied to Meta, I'd be interested. It also sounds a little half-baked still.\n",
+				"date_published": "2026-12-01T14:25:17-06:00",
+				"url": "https://www.manton.org/2026/12/01/more-about-the-muse-charm.html"
+			},
+			{
+				"id": "http://manton.micro.blog/2026/12/01/i-played-around-with-the.html",
+				
+				"content_html": "<p>I played around with the Duo and HomeView in the Apple Store over the Thanksgiving weekend. I love the size of the HomeView. But I rarely use Siri. So for me it’s like the Muse Charm: great form factor but too locked in to a specific platform.</p>\n",
+				"content_text": "I played around with the Duo and HomeView in the Apple Store over the Thanksgiving weekend. I love the size of the HomeView. But I rarely use Siri. So for me it’s like the Muse Charm: great form factor but too locked in to a specific platform.\n",
+				"date_published": "2026-12-01T14:07:28-06:00",
+				"url": "https://www.manton.org/2026/12/01/i-played-around-with-the.html"
+			},
+			{
+				"id": "http://manton.micro.blog/2026/12/01/this-is-a-thoughtful-essay.html",
+				
+				"content_html": "<p>This is <a href=\"https://shayazarkesh.org/essays/the-paradox-of-competitive-altruism\">a thoughtful essay by Shaya Zarkesh</a>, who left Anthropic a few months ago, about competition and believing we are the only ones with good intentions:</p>\n<blockquote>\n<p>I understand the historical reasons for Anthropic&rsquo;s distrust of its competitors, especially OpenAI. I too was genuinely scared by what I perceived to be a lack of concern about certain AI risks and a degree of carelessness in their actions. But in hindsight, I think I was also far too cynical about Sam. I now view many of the decisions I once attributed to bad intentions quite differently after hearing the other side of the story.</p>\n</blockquote>\n",
+				"content_text": "This is [a thoughtful essay by Shaya Zarkesh](https://shayazarkesh.org/essays/the-paradox-of-competitive-altruism), who left Anthropic a few months ago, about competition and believing we are the only ones with good intentions:\n\n> I understand the historical reasons for Anthropic's distrust of its competitors, especially OpenAI. I too was genuinely scared by what I perceived to be a lack of concern about certain AI risks and a degree of carelessness in their actions. But in hindsight, I think I was also far too cynical about Sam. I now view many of the decisions I once attributed to bad intentions quite differently after hearing the other side of the story.\n",
+				"date_published": "2026-12-01T13:27:51-06:00",
+				"url": "https://www.manton.org/2026/12/01/this-is-a-thoughtful-essay.html"
+			},
+			{
+				"id": "http://manton.micro.blog/2026/12/01/finished-writing-a-blog-post.html",
+				
+				"content_html": "<p>Finished writing a blog post about Jensen Huang&rsquo;s return to Nvidia, will post it eventually. One surprise along the way is that it made me reevaluate our response to Mark Zuckerberg&rsquo;s many appearances before Congress and <em>how much we blew it</em> trying to rein in Meta&rsquo;s power.</p>\n",
+				"content_text": "Finished writing a blog post about Jensen Huang's return to Nvidia, will post it eventually. One surprise along the way is that it made me reevaluate our response to Mark Zuckerberg's many appearances before Congress and _how much we blew it_ trying to rein in Meta's power.\n",
+				"date_published": "2026-12-01T12:09:28-06:00",
+				"url": "https://www.manton.org/2026/12/01/finished-writing-a-blog-post.html"
+			},
+			{
 				"id": "http://manton.micro.blog/2026/12/01/browsing-the-filmography-for-michael.html",
 				
 				"content_html": "<p>Browsing the filmography for Michael Caine. It&rsquo;s ridiculously long. What a career, lots of favorites in there. And it&rsquo;s the season for a rewatch of Muppet Christmas Carol. Rest in peace.</p>\n",
@@ -107,8 +207,8 @@
 			{
 				"id": "http://manton.micro.blog/2026/11/28/i-updated-the-mac-app.html",
 				
-				"content_html": "<p>I updated the Mac app today with a new book details pane for your bookshelves. It has the book description and also page count. Double-click on a book in the list to show or hide it.</p>\n<img src=\"uploads/2026/paste-5f2f087e.png\" alt=\"A reading list interface displays 210 finished books, highlighting Children of Time by Adrian Tchaikovsky along with a brief description of the book.\">\n",
-				"content_text": "I updated the Mac app today with a new book details pane for your bookshelves. It has the book description and also page count. Double-click on a book in the list to show or hide it.\n\n<img src=\"uploads/2026/paste-5f2f087e.png\" alt=\"A reading list interface displays 210 finished books, highlighting Children of Time by Adrian Tchaikovsky along with a brief description of the book.\">\n",
+				"content_html": "<p>I updated the Mac app today with a new book details pane for your bookshelves. It has the book description and also page count. Double-click on a book in the list to show or hide it.</p>\n<img src=\"https://cdn.uploads.micro.blog/10/2026/paste-5f2f087e.png\" alt=\"A reading list interface displays 210 finished books, highlighting Children of Time by Adrian Tchaikovsky along with a brief description of the book.\">\n",
+				"content_text": "I updated the Mac app today with a new book details pane for your bookshelves. It has the book description and also page count. Double-click on a book in the list to show or hide it.\n\n<img src=\"https://cdn.uploads.micro.blog/10/2026/paste-5f2f087e.png\" alt=\"A reading list interface displays 210 finished books, highlighting Children of Time by Adrian Tchaikovsky along with a brief description of the book.\">\n",
 				"date_published": "2026-11-28T19:31:54-06:00",
 				"url": "https://www.manton.org/2026/11/28/i-updated-the-mac-app.html",
 				"tags": ["Photos"]
@@ -358,8 +458,8 @@
 			{
 				"id": "http://manton.micro.blog/2026/11/22/openai-dot-seems-to-be.html",
 				
-				"content_html": "<p>OpenAI dot seems to be becoming more proactive. I got this message this weekend, unprompted. If you don&rsquo;t mind the creepiness of it knowing way too much about me, it&rsquo;s amazing.</p>\n<img src=\"uploads/2026/paste-f7a0a409.png\" width=\"600\" height=\"204\" alt=\"\">\n",
-				"content_text": "OpenAI dot seems to be becoming more proactive. I got this message this weekend, unprompted. If you don't mind the creepiness of it knowing way too much about me, it's amazing.\n\n<img src=\"uploads/2026/paste-f7a0a409.png\" width=\"600\" height=\"204\" alt=\"\">\n",
+				"content_html": "<p>OpenAI dot seems to be becoming more proactive. I got this message this weekend, unprompted. If you don&rsquo;t mind the creepiness of it knowing way too much about me, it&rsquo;s amazing.</p>\n<img src=\"https://cdn.uploads.micro.blog/10/2026/paste-f7a0a409.png\" width=\"600\" height=\"204\" alt=\"\">\n",
+				"content_text": "OpenAI dot seems to be becoming more proactive. I got this message this weekend, unprompted. If you don't mind the creepiness of it knowing way too much about me, it's amazing.\n\n<img src=\"https://cdn.uploads.micro.blog/10/2026/paste-f7a0a409.png\" width=\"600\" height=\"204\" alt=\"\">\n",
 				"date_published": "2026-11-22T12:03:09-06:00",
 				"url": "https://www.manton.org/2026/11/22/openai-dot-seems-to-be.html",
 				"tags": ["Photos","Artificial Intelligence"]
@@ -609,8 +709,8 @@
 			{
 				"id": "http://manton.micro.blog/2026/11/18/weve-been-thinking-a-lot.html",
 				
-				"content_html": "<p>We&rsquo;ve been thinking a lot about our dog as he gets older. He had 8 brothers and sisters when we adopted him as a pup, and we just heard that all except 1 have passed away. Hoping for a couple more years. Here&rsquo;s a photo from earlier this month of him really wanting one of my fries.</p>\n<img src=\"https://cdn.uploads.micro.blog/10/2026/ollie-chick-fil-a.jpg\" alt=\"A man sitting at an outdoor table is smiling at a white dog while holding a Chick-fil-A fry, with sauce packets on the table.\">\n",
-				"content_text": "We've been thinking a lot about our dog as he gets older. He had 8 brothers and sisters when we adopted him as a pup, and we just heard that all except 1 have passed away. Hoping for a couple more years. Here's a photo from earlier this month of him really wanting one of my fries.\n\n<img src=\"https://cdn.uploads.micro.blog/10/2026/ollie-chick-fil-a.jpg\" alt=\"A man sitting at an outdoor table is smiling at a white dog while holding a Chick-fil-A fry, with sauce packets on the table.\">\n",
+				"content_html": "<p>We&rsquo;ve been thinking a lot about our dog as he gets older. He had 8 brothers and sisters when we adopted him as a pup, and we just heard that all except 1 have passed away. Hoping for a couple more years. Here&rsquo;s a photo from earlier this month of him really wanting one of my fries.</p>\n<img src=\"uploads/2026/ollie-chick-fil-a.jpg\" alt=\"A man sitting at an outdoor table is smiling at a white dog while holding a Chick-fil-A fry, with sauce packets on the table.\">\n",
+				"content_text": "We've been thinking a lot about our dog as he gets older. He had 8 brothers and sisters when we adopted him as a pup, and we just heard that all except 1 have passed away. Hoping for a couple more years. Here's a photo from earlier this month of him really wanting one of my fries.\n\n<img src=\"uploads/2026/ollie-chick-fil-a.jpg\" alt=\"A man sitting at an outdoor table is smiling at a white dog while holding a Chick-fil-A fry, with sauce packets on the table.\">\n",
 				"date_published": "2026-11-18T12:24:35-06:00",
 				"url": "https://www.manton.org/2026/11/18/weve-been-thinking-a-lot.html",
 				"tags": ["Photos"]
