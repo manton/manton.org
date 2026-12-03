@@ -7,6 +7,81 @@
 	"items": [
 		
 			{
+				"id": "http://manton.micro.blog/2026/12/03/wrapped-up-a-minor-update.html",
+				
+				"content_html": "<p>Wrapped up a minor update to <a href=\"https://wavelength.micro.blog/\">Wavelength for Mac</a> today. I used this version to edit the latest episode of my Timetable podcast.</p>\n",
+				"content_text": "Wrapped up a minor update to [Wavelength for Mac](https://wavelength.micro.blog/) today. I used this version to edit the latest episode of my Timetable podcast.\n",
+				"date_published": "2026-12-03T11:24:56-06:00",
+				"url": "https://www.manton.org/2026/12/03/wrapped-up-a-minor-update.html"
+			},
+			{
+				"id": "http://manton.micro.blog/2026/12/03/jonathan-desrosiers-built-a-wordpress.html",
+				
+				"content_html": "<p>Jonathan Desrosiers <a href=\"https://jonathandesrosiers.com/2026/11/praline-the-web-of-markdown-and-wordpress/\">built a WordPress plugin called Praline</a> that publishes Markdown versions of blog posts. Looks cool. Jonathan blogs:</p>\n<blockquote>\n<p>The web is inherently and intentionally open by default. Yet every day we’re conditioned to think that the open web is at risk. Through many small and nuanced decisions, we accept trade-offs counter to openness, often for the sake of convenience.</p>\n</blockquote>\n",
+				"content_text": "Jonathan Desrosiers [built a WordPress plugin called Praline](https://jonathandesrosiers.com/2026/11/praline-the-web-of-markdown-and-wordpress/) that publishes Markdown versions of blog posts. Looks cool. Jonathan blogs:\n\n> The web is inherently and intentionally open by default. Yet every day we’re conditioned to think that the open web is at risk. Through many small and nuanced decisions, we accept trade-offs counter to openness, often for the sake of convenience.\n",
+				"date_published": "2026-12-03T10:30:00-06:00",
+				"url": "https://www.manton.org/2026/12/03/jonathan-desrosiers-built-a-wordpress.html"
+			},
+			{
+				"id": "http://manton.micro.blog/2026/12/03/is-it-too-much-to.html",
+				
+				"content_html": "<p>Is it too much to ask for people who are running our government to know how to pronounce Nvidia? Come on already. Certainly mispronouncing shouldn&rsquo;t disqualify your arguments, but it does not inspire confidence that you know anything about this.</p>\n",
+				"content_text": "Is it too much to ask for people who are running our government to know how to pronounce Nvidia? Come on already. Certainly mispronouncing shouldn't disqualify your arguments, but it does not inspire confidence that you know anything about this.\n",
+				"date_published": "2026-12-03T10:15:00-06:00",
+				"url": "https://www.manton.org/2026/12/03/is-it-too-much-to.html"
+			},
+			{
+				"id": "http://manton.micro.blog/2026/12/03/spontaneously-decided-to-record-a.html",
+				
+				"content_html": "<p>Spontaneously decided to record <a href=\"https://timetable.manton.org/2026/12/03/episode-walking-recent-thoughts.html\">a new episode of Timetable</a> this morning. I&rsquo;m walking and sound a little out of breath, apparently I can&rsquo;t talk and walk at the same time. Just a short update on Micro.blog apps and what I&rsquo;ve been working on this week.</p>\n",
+				"content_text": "Spontaneously decided to record [a new episode of Timetable](https://timetable.manton.org/2026/12/03/episode-walking-recent-thoughts.html) this morning. I'm walking and sound a little out of breath, apparently I can't talk and walk at the same time. Just a short update on Micro.blog apps and what I've been working on this week.\n",
+				"date_published": "2026-12-03T09:58:15-06:00",
+				"url": "https://www.manton.org/2026/12/03/spontaneously-decided-to-record-a.html",
+				"tags": ["Podcasts"]
+			},
+			{
+				"id": "http://manton.micro.blog/2026/12/03/watching-the-jensen-huang-testimony.html",
+				
+				"content_html": "<p>Watching the <a href=\"https://www.nbcnews.com/video/watch-live-nvidia-ceo-jensen-huang-testifies-at-senate-hearing-274496069669\">Jensen Huang testimony livestream</a>, of course! 🍿</p>\n",
+				"content_text": "Watching the [Jensen Huang testimony livestream](https://www.nbcnews.com/video/watch-live-nvidia-ceo-jensen-huang-testifies-at-senate-hearing-274496069669), of course! 🍿\n",
+				"date_published": "2026-12-03T09:09:20-06:00",
+				"url": "https://www.manton.org/2026/12/03/watching-the-jensen-huang-testimony.html",
+				"tags": ["Artificial Intelligence"]
+			},
+			{
+				"id": "http://manton.micro.blog/2026/12/02/the-plot-thickens-first-in.html",
+				
+				"content_html": "<p>The plot thickens… First in Rust, now <a href=\"https://laravel.com/blog/introducing-laravel-for-go\">Laravel Go</a>. This is probably the first new web framework in 20 years that I’m actually interested in.</p>\n",
+				"content_text": "The plot thickens… First in Rust, now [Laravel Go](https://laravel.com/blog/introducing-laravel-for-go). This is probably the first new web framework in 20 years that I’m actually interested in.\n",
+				"date_published": "2026-12-02T22:01:15-06:00",
+				"url": "https://www.manton.org/2026/12/02/the-plot-thickens-first-in.html"
+			},
+			{
+				"id": "http://manton.micro.blog/2026/12/02/spurs-looked-good-in-the.html",
+				
+				"content_html": "<p>Spurs looked good in the last few minutes. After the loss to the Bucks this week, I was nervous tonight’s game was so close most of the way. 🏀</p>\n",
+				"content_text": "Spurs looked good in the last few minutes. After the loss to the Bucks this week, I was nervous tonight’s game was so close most of the way. 🏀\n",
+				"date_published": "2026-12-02T21:36:49-06:00",
+				"url": "https://www.manton.org/2026/12/02/spurs-looked-good-in-the.html"
+			},
+			{
+				"id": "http://manton.micro.blog/2026/12/02/for-he-made-that-ring.html",
+				
+				"content_html": "<p><em>“…for he made that Ring himself, it is his, and he let a great part of his own former power pass into it, so that he could rule all the others.” — LotR</em></p>\n<p>Rings of Power could be so much more, but the forging of the One Ring was really well done. There doesn’t appear to be a description in the books.</p>\n<img src=\"https://cdn.uploads.micro.blog/10/2026/209b5620-d1a2-4fc0-affe-96547af19c5e.jpg\" alt=\"The page is a passage from the book The Shadow of the Past, discussing the power struggle involving the One Ring, the roles of the Nine and the Seven, Frodo’s fears, the strength of the Elves, and references to Middle-earth lore such as the Men of Westeros and Elendil of Westernesse.\">\n",
+				"content_text": "_“…for he made that Ring himself, it is his, and he let a great part of his own former power pass into it, so that he could rule all the others.” — LotR_\n\nRings of Power could be so much more, but the forging of the One Ring was really well done. There doesn’t appear to be a description in the books.\n\n<img src=\"https://cdn.uploads.micro.blog/10/2026/209b5620-d1a2-4fc0-affe-96547af19c5e.jpg\" alt=\"The page is a passage from the book The Shadow of the Past, discussing the power struggle involving the One Ring, the roles of the Nine and the Seven, Frodo’s fears, the strength of the Elves, and references to Middle-earth lore such as the Men of Westeros and Elendil of Westernesse.\">\n",
+				"date_published": "2026-12-02T19:08:11-06:00",
+				"url": "https://www.manton.org/2026/12/02/for-he-made-that-ring.html",
+				"tags": ["Photos"]
+			},
+			{
+				"id": "http://manton.micro.blog/2026/12/02/this-is-disappointing-just-got.html",
+				
+				"content_html": "<p>This is disappointing. Just got this email from The New York Times about shutting down their API next month:</p>\n<blockquote>\n<p>We appreciate your interest in our independent journalism. Unfortunately, we have decided to sunset our APIs as part of our commitment to protecting our intellectual property from unauthorized and unlicensed use.</p>\n</blockquote>\n<p>I use the API to show the NYT bestselling books in Micro.blog and Epilogue.</p>\n",
+				"content_text": "This is disappointing. Just got this email from The New York Times about shutting down their API next month:\n\n> We appreciate your interest in our independent journalism. Unfortunately, we have decided to sunset our APIs as part of our commitment to protecting our intellectual property from unauthorized and unlicensed use.\n\nI use the API to show the NYT bestselling books in Micro.blog and Epilogue.\n",
+				"date_published": "2026-12-02T12:59:45-06:00",
+				"url": "https://www.manton.org/2026/12/02/this-is-disappointing-just-got.html"
+			},
+			{
 				"id": "http://manton.micro.blog/2026/12/02/in-other-mastodon-news-i.html",
 				
 				"content_html": "<p>In other Mastodon news, I decided to take a fresh look at showing followers-only ActivityPub posts in the Micro.blog timeline. It&rsquo;s weird since Micro.blog really wants almost everything to be on blogs and the web. That&rsquo;s the whole point, blogs! But I&rsquo;m testing the change and it should ship tomorrow.</p>\n",
@@ -43,8 +118,8 @@
 			{
 				"id": "http://manton.micro.blog/2026/12/02/a-couple-months-ago-i.html",
 				
-				"content_html": "<p>A couple months ago, I blogged about using single pinned AI threads per project. I wasn&rsquo;t sure if I would stick with it, but I have. Here&rsquo;s a screenshot of how I use it. My dot at the top gets everything that isn&rsquo;t related to a project.</p>\n<p>Much cleaner than managing your own threads.</p>\n<img src=\"uploads/2026/paste-7f483e82.png\" alt=\"Screenshot of projects list in Codex desktop app.\">\n",
-				"content_text": "A couple months ago, I blogged about using single pinned AI threads per project. I wasn't sure if I would stick with it, but I have. Here's a screenshot of how I use it. My dot at the top gets everything that isn't related to a project.\n\nMuch cleaner than managing your own threads.\n\n<img src=\"uploads/2026/paste-7f483e82.png\" alt=\"Screenshot of projects list in Codex desktop app.\">\n",
+				"content_html": "<p>A couple months ago, I blogged about using single pinned AI threads per project. I wasn&rsquo;t sure if I would stick with it, but I have. Here&rsquo;s a screenshot of how I use it. My dot at the top gets everything that isn&rsquo;t related to a project.</p>\n<p>Much cleaner than managing your own threads.</p>\n<img src=\"https://cdn.uploads.micro.blog/10/2026/paste-7f483e82.png\" alt=\"Screenshot of projects list in Codex desktop app.\">\n",
+				"content_text": "A couple months ago, I blogged about using single pinned AI threads per project. I wasn't sure if I would stick with it, but I have. Here's a screenshot of how I use it. My dot at the top gets everything that isn't related to a project.\n\nMuch cleaner than managing your own threads.\n\n<img src=\"https://cdn.uploads.micro.blog/10/2026/paste-7f483e82.png\" alt=\"Screenshot of projects list in Codex desktop app.\">\n",
 				"date_published": "2026-12-02T09:23:21-06:00",
 				"url": "https://www.manton.org/2026/12/02/a-couple-months-ago-i.html",
 				"tags": ["Photos"]
@@ -268,8 +343,8 @@
 			{
 				"id": "http://manton.micro.blog/2026/11/26/this-is-a-fun-logo.html",
 				
-				"content_html": "<p>This is a fun logo. Black Cat Coffee in Lafayette. ☕️</p>\n<img src=\"https://cdn.uploads.micro.blog/10/2026/ad173ac2-de2f-49eb-a6ae-c06709c25703.jpg\" width=\"600\" height=\"600\" alt=\"A large sign on a dark building wall displays the text Black Cat Coffee House with a steaming coffee cup featuring a black cat inside the cup.\">\n",
-				"content_text": "This is a fun logo. Black Cat Coffee in Lafayette. ☕️\n\n<img src=\"https://cdn.uploads.micro.blog/10/2026/ad173ac2-de2f-49eb-a6ae-c06709c25703.jpg\" width=\"600\" height=\"600\" alt=\"A large sign on a dark building wall displays the text Black Cat Coffee House with a steaming coffee cup featuring a black cat inside the cup.\">\n",
+				"content_html": "<p>This is a fun logo. Black Cat Coffee in Lafayette. ☕️</p>\n<img src=\"uploads/2026/ad173ac2-de2f-49eb-a6ae-c06709c25703.jpg\" width=\"600\" height=\"600\" alt=\"A large sign on a dark building wall displays the text Black Cat Coffee House with a steaming coffee cup featuring a black cat inside the cup.\">\n",
+				"content_text": "This is a fun logo. Black Cat Coffee in Lafayette. ☕️\n\n<img src=\"uploads/2026/ad173ac2-de2f-49eb-a6ae-c06709c25703.jpg\" width=\"600\" height=\"600\" alt=\"A large sign on a dark building wall displays the text Black Cat Coffee House with a steaming coffee cup featuring a black cat inside the cup.\">\n",
 				"date_published": "2026-11-26T15:06:41-06:00",
 				"url": "https://www.manton.org/2026/11/26/this-is-a-fun-logo.html",
 				"tags": ["Photos","Coffee"]
@@ -709,8 +784,8 @@
 			{
 				"id": "http://manton.micro.blog/2026/11/18/weve-been-thinking-a-lot.html",
 				
-				"content_html": "<p>We&rsquo;ve been thinking a lot about our dog as he gets older. He had 8 brothers and sisters when we adopted him as a pup, and we just heard that all except 1 have passed away. Hoping for a couple more years. Here&rsquo;s a photo from earlier this month of him really wanting one of my fries.</p>\n<img src=\"uploads/2026/ollie-chick-fil-a.jpg\" alt=\"A man sitting at an outdoor table is smiling at a white dog while holding a Chick-fil-A fry, with sauce packets on the table.\">\n",
-				"content_text": "We've been thinking a lot about our dog as he gets older. He had 8 brothers and sisters when we adopted him as a pup, and we just heard that all except 1 have passed away. Hoping for a couple more years. Here's a photo from earlier this month of him really wanting one of my fries.\n\n<img src=\"uploads/2026/ollie-chick-fil-a.jpg\" alt=\"A man sitting at an outdoor table is smiling at a white dog while holding a Chick-fil-A fry, with sauce packets on the table.\">\n",
+				"content_html": "<p>We&rsquo;ve been thinking a lot about our dog as he gets older. He had 8 brothers and sisters when we adopted him as a pup, and we just heard that all except 1 have passed away. Hoping for a couple more years. Here&rsquo;s a photo from earlier this month of him really wanting one of my fries.</p>\n<img src=\"https://cdn.uploads.micro.blog/10/2026/ollie-chick-fil-a.jpg\" alt=\"A man sitting at an outdoor table is smiling at a white dog while holding a Chick-fil-A fry, with sauce packets on the table.\">\n",
+				"content_text": "We've been thinking a lot about our dog as he gets older. He had 8 brothers and sisters when we adopted him as a pup, and we just heard that all except 1 have passed away. Hoping for a couple more years. Here's a photo from earlier this month of him really wanting one of my fries.\n\n<img src=\"https://cdn.uploads.micro.blog/10/2026/ollie-chick-fil-a.jpg\" alt=\"A man sitting at an outdoor table is smiling at a white dog while holding a Chick-fil-A fry, with sauce packets on the table.\">\n",
 				"date_published": "2026-11-18T12:24:35-06:00",
 				"url": "https://www.manton.org/2026/11/18/weve-been-thinking-a-lot.html",
 				"tags": ["Photos"]
