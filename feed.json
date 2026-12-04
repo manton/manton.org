@@ -7,6 +7,55 @@
 	"items": [
 		
 			{
+				"id": "http://manton.micro.blog/2026/12/04/new-microblog-holiday-photo-challenge.html",
+				
+				"content_html": "<p>New Micro.blog holiday photo challenge starts on Monday. With&hellip; prizes? 🎁</p>\n",
+				"content_text": "New Micro.blog holiday photo challenge starts on Monday. With... prizes? 🎁\n",
+				"date_published": "2026-12-04T11:04:30-06:00",
+				"url": "https://www.manton.org/2026/12/04/new-microblog-holiday-photo-challenge.html"
+			},
+			{
+				"id": "http://manton.micro.blog/2026/12/04/ive-been-using-gpt-astra.html",
+				
+				"content_html": "<p>I&rsquo;ve been using GPT-6.2 Astra more and I think I&rsquo;ve figured out why some people thought it was a regression. The way it communicates is strange, almost too short, like it can&rsquo;t be bothered to really explain anything. For me, either GPT-6 Astra or 6.1 Sol feel better. 🤖</p>\n",
+				"content_text": "I've been using GPT-6.2 Astra more and I think I've figured out why some people thought it was a regression. The way it communicates is strange, almost too short, like it can't be bothered to really explain anything. For me, either GPT-6 Astra or 6.1 Sol feel better. 🤖\n",
+				"date_published": "2026-12-04T10:04:04-06:00",
+				"url": "https://www.manton.org/2026/12/04/ive-been-using-gpt-astra.html"
+			},
+			{
+				"id": "http://manton.micro.blog/2026/12/03/cool-to-see-thinking-machines.html",
+				
+				"content_html": "<p>Cool to see <a href=\"https://bsky.app/profile/thinkingmachines.ai\">Thinking Machines join Bluesky</a>. If we had a little more discussion from folks at AI labs, it would help reduce what feels like X&rsquo;s monopoly on AI news. Maybe Anthropic and Hugging Face can dust off their old Bluesky accounts too.</p>\n",
+				"content_text": "Cool to see [Thinking Machines join Bluesky](https://bsky.app/profile/thinkingmachines.ai). If we had a little more discussion from folks at AI labs, it would help reduce what feels like X's monopoly on AI news. Maybe Anthropic and Hugging Face can dust off their old Bluesky accounts too.\n",
+				"date_published": "2026-12-03T22:47:19-06:00",
+				"url": "https://www.manton.org/2026/12/03/cool-to-see-thinking-machines.html"
+			},
+			{
+				"id": "http://manton.micro.blog/2026/12/03/rolling-out-an-activitypub-improvement.html",
+				
+				"content_html": "<p>Rolling out an ActivityPub improvement so that Mastodon followers-only posts show up in the Micro.blog timeline. Along the way, there was a bug that caused some erroneous &ldquo;follow&rdquo; requests to be sent out. I corrected them.</p>\n<p>It&rsquo;s partially live now and will be fully enabled for all users soon.</p>\n",
+				"content_text": "Rolling out an ActivityPub improvement so that Mastodon followers-only posts show up in the Micro.blog timeline. Along the way, there was a bug that caused some erroneous \"follow\" requests to be sent out. I corrected them.\n\nIt's partially live now and will be fully enabled for all users soon.\n",
+				"date_published": "2026-12-03T21:49:39-06:00",
+				"url": "https://www.manton.org/2026/12/03/rolling-out-an-activitypub-improvement.html"
+			},
+			{
+				"id": "http://manton.micro.blog/2026/12/03/lots-of-security-fixes-in.html",
+				
+				"content_html": "<p>Lots of security fixes in Micro.blog this year, thanks in part to AI being able to review old code or dependencies. So that&rsquo;s good. But the <em>sky is falling</em> rhetoric is so much noise. I don&rsquo;t think there has been an exploit or crypto breakthrough yet that has lived up to the panic. (Knock on wood&hellip;)</p>\n",
+				"content_text": "Lots of security fixes in Micro.blog this year, thanks in part to AI being able to review old code or dependencies. So that's good. But the _sky is falling_ rhetoric is so much noise. I don't think there has been an exploit or crypto breakthrough yet that has lived up to the panic. (Knock on wood...)\n",
+				"date_published": "2026-12-03T16:47:44-06:00",
+				"url": "https://www.manton.org/2026/12/03/lots-of-security-fixes-in.html",
+				"tags": ["Artificial Intelligence"]
+			},
+			{
+				"id": "http://manton.micro.blog/2026/12/03/enabled-the-snow-fall-plugin.html",
+				
+				"content_html": "<p>Enabled the snow fall plug-in on my blog for the holidays. ❄️</p>\n",
+				"content_text": "Enabled the snow fall plug-in on my blog for the holidays. ❄️\n",
+				"date_published": "2026-12-03T13:15:27-06:00",
+				"url": "https://www.manton.org/2026/12/03/enabled-the-snow-fall-plugin.html"
+			},
+			{
 				"id": "http://manton.micro.blog/2026/12/03/wrapped-up-a-minor-update.html",
 				
 				"content_html": "<p>Wrapped up a minor update to <a href=\"https://wavelength.micro.blog/\">Wavelength for Mac</a> today. I used this version to edit the latest episode of my Timetable podcast.</p>\n",
@@ -343,8 +392,8 @@
 			{
 				"id": "http://manton.micro.blog/2026/11/26/this-is-a-fun-logo.html",
 				
-				"content_html": "<p>This is a fun logo. Black Cat Coffee in Lafayette. ☕️</p>\n<img src=\"uploads/2026/ad173ac2-de2f-49eb-a6ae-c06709c25703.jpg\" width=\"600\" height=\"600\" alt=\"A large sign on a dark building wall displays the text Black Cat Coffee House with a steaming coffee cup featuring a black cat inside the cup.\">\n",
-				"content_text": "This is a fun logo. Black Cat Coffee in Lafayette. ☕️\n\n<img src=\"uploads/2026/ad173ac2-de2f-49eb-a6ae-c06709c25703.jpg\" width=\"600\" height=\"600\" alt=\"A large sign on a dark building wall displays the text Black Cat Coffee House with a steaming coffee cup featuring a black cat inside the cup.\">\n",
+				"content_html": "<p>This is a fun logo. Black Cat Coffee in Lafayette. ☕️</p>\n<img src=\"https://cdn.uploads.micro.blog/10/2026/ad173ac2-de2f-49eb-a6ae-c06709c25703.jpg\" width=\"600\" height=\"600\" alt=\"A large sign on a dark building wall displays the text Black Cat Coffee House with a steaming coffee cup featuring a black cat inside the cup.\">\n",
+				"content_text": "This is a fun logo. Black Cat Coffee in Lafayette. ☕️\n\n<img src=\"https://cdn.uploads.micro.blog/10/2026/ad173ac2-de2f-49eb-a6ae-c06709c25703.jpg\" width=\"600\" height=\"600\" alt=\"A large sign on a dark building wall displays the text Black Cat Coffee House with a steaming coffee cup featuring a black cat inside the cup.\">\n",
 				"date_published": "2026-11-26T15:06:41-06:00",
 				"url": "https://www.manton.org/2026/11/26/this-is-a-fun-logo.html",
 				"tags": ["Photos","Coffee"]
@@ -784,8 +833,8 @@
 			{
 				"id": "http://manton.micro.blog/2026/11/18/weve-been-thinking-a-lot.html",
 				
-				"content_html": "<p>We&rsquo;ve been thinking a lot about our dog as he gets older. He had 8 brothers and sisters when we adopted him as a pup, and we just heard that all except 1 have passed away. Hoping for a couple more years. Here&rsquo;s a photo from earlier this month of him really wanting one of my fries.</p>\n<img src=\"https://cdn.uploads.micro.blog/10/2026/ollie-chick-fil-a.jpg\" alt=\"A man sitting at an outdoor table is smiling at a white dog while holding a Chick-fil-A fry, with sauce packets on the table.\">\n",
-				"content_text": "We've been thinking a lot about our dog as he gets older. He had 8 brothers and sisters when we adopted him as a pup, and we just heard that all except 1 have passed away. Hoping for a couple more years. Here's a photo from earlier this month of him really wanting one of my fries.\n\n<img src=\"https://cdn.uploads.micro.blog/10/2026/ollie-chick-fil-a.jpg\" alt=\"A man sitting at an outdoor table is smiling at a white dog while holding a Chick-fil-A fry, with sauce packets on the table.\">\n",
+				"content_html": "<p>We&rsquo;ve been thinking a lot about our dog as he gets older. He had 8 brothers and sisters when we adopted him as a pup, and we just heard that all except 1 have passed away. Hoping for a couple more years. Here&rsquo;s a photo from earlier this month of him really wanting one of my fries.</p>\n<img src=\"uploads/2026/ollie-chick-fil-a.jpg\" alt=\"A man sitting at an outdoor table is smiling at a white dog while holding a Chick-fil-A fry, with sauce packets on the table.\">\n",
+				"content_text": "We've been thinking a lot about our dog as he gets older. He had 8 brothers and sisters when we adopted him as a pup, and we just heard that all except 1 have passed away. Hoping for a couple more years. Here's a photo from earlier this month of him really wanting one of my fries.\n\n<img src=\"uploads/2026/ollie-chick-fil-a.jpg\" alt=\"A man sitting at an outdoor table is smiling at a white dog while holding a Chick-fil-A fry, with sauce packets on the table.\">\n",
 				"date_published": "2026-11-18T12:24:35-06:00",
 				"url": "https://www.manton.org/2026/11/18/weve-been-thinking-a-lot.html",
 				"tags": ["Photos"]
