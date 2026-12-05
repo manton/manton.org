@@ -7,6 +7,64 @@
 	"items": [
 		
 			{
+				"id": "http://manton.micro.blog/2026/12/05/apple-recently-updated-app-store.html",
+				
+				"content_html": "<p>Apple recently updated App Store Connect so that the &ldquo;what&rsquo;s new in this version&rdquo; field defaults to the text from the last release. I figured this was a bug until I remembered that many apps just repeat the same dumb &ldquo;bug fixes&rdquo; for every release.</p>\n",
+				"content_text": "Apple recently updated App Store Connect so that the \"what's new in this version\" field defaults to the text from the last release. I figured this was a bug until I remembered that many apps just repeat the same dumb \"bug fixes\" for every release.\n",
+				"date_published": "2026-12-05T13:30:00-06:00",
+				"url": "https://www.manton.org/2026/12/05/apple-recently-updated-app-store.html"
+			},
+			{
+				"id": "http://manton.micro.blog/2026/12/05/i-almost-never-repost-memes.html",
+				
+				"content_html": "<p>I almost never repost memes, but I do like this one posted by Anuj Ahooja <a href=\"https://bsky.app/profile/did:plc:xgvzy7ni6ig6ievcbls5jaxe/post/3n3wsjizaas25\">on Bluesky</a>. &ldquo;It&rsquo;s en-vidia&hellip;&rdquo; 🧹</p>\n",
+				"content_text": "I almost never repost memes, but I do like this one posted by Anuj Ahooja [on Bluesky](https://bsky.app/profile/did:plc:xgvzy7ni6ig6ievcbls5jaxe/post/3n3wsjizaas25). \"It's en-vidia...\" 🧹\n",
+				"date_published": "2026-12-05T12:58:28-06:00",
+				"url": "https://www.manton.org/2026/12/05/i-almost-never-repost-memes.html"
+			},
+			{
+				"id": "http://manton.micro.blog/2026/12/05/this-is-a-good-perspective.html",
+				
+				"content_html": "<p>This is a good perspective from Lawrence Lessig (<a href=\"https://simonwillison.net/2026/Dec/5/lawrence-lessig/\">via Simon Willison</a>) that I hadn&rsquo;t considered much before:</p>\n<blockquote>\n<p>If the relatively powerless are going to be shamed for using AI, let’s shame the relatively powerful for using staff.</p>\n</blockquote>\n<p>A big part of the divide in AI is whether we think it further entrenches the powerful or whether it is democratizing, e.g. in this case giving anyone access to the same writing &ldquo;staff&rdquo; that the rich have.</p>\n",
+				"content_text": "This is a good perspective from Lawrence Lessig ([via Simon Willison](https://simonwillison.net/2026/Dec/5/lawrence-lessig/)) that I hadn't considered much before:\n\n> If the relatively powerless are going to be shamed for using AI, let’s shame the relatively powerful for using staff.\n\nA big part of the divide in AI is whether we think it further entrenches the powerful or whether it is democratizing, e.g. in this case giving anyone access to the same writing \"staff\" that the rich have.\n",
+				"date_published": "2026-12-05T12:37:15-06:00",
+				"url": "https://www.manton.org/2026/12/05/this-is-a-good-perspective.html",
+				"tags": ["Artificial Intelligence"]
+			},
+			{
+				"id": "http://manton.micro.blog/2026/12/05/joint-statement-from-openai-and.html",
+				
+				"content_html": "<p><a href=\"https://openai.com/index/joint-statement-recent-advances-cryptography/\">Joint statement</a> from OpenAI and Anthropic. It&rsquo;s more helpful than the panic from earlier rumors:</p>\n<blockquote>\n<p>In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed. These findings do not affect NIST’s post-quantum standards and they aren’t an immediate threat to the public.</p>\n</blockquote>\n<p>Good to see these labs working together. OpenAI and Anthropic have now also <a href=\"https://www.anthropic.com/research/measuring-capabilities-pacing-frontier\">shared pretraining metrics</a>, something closely held before.</p>\n",
+				"content_text": "[Joint statement](https://openai.com/index/joint-statement-recent-advances-cryptography/) from OpenAI and Anthropic. It's more helpful than the panic from earlier rumors:\n\n> In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed. These findings do not affect NIST’s post-quantum standards and they aren’t an immediate threat to the public.\n\nGood to see these labs working together. OpenAI and Anthropic have now also [shared pretraining metrics](https://www.anthropic.com/research/measuring-capabilities-pacing-frontier), something closely held before.\n",
+				"date_published": "2026-12-05T11:56:02-06:00",
+				"url": "https://www.manton.org/2026/12/05/joint-statement-from-openai-and.html"
+			},
+			{
+				"id": "http://manton.micro.blog/2026/12/04/spurs-in-dallas-lots-of.html",
+				
+				"content_html": "<p>Spurs in Dallas. Lots of Spurs fan here! NBA Cup quarterfinals. 🏀</p>\n<img src=\"uploads/2026/67833b96-5bd8-48e4-8a29-9e52b1cadbd7.jpg\" width=\"600\" height=\"600\" alt=\"A basketball game is being played in a packed indoor arena with the scoreboard showing 8 seconds remaining on the shot clock.\">\n",
+				"content_text": "Spurs in Dallas. Lots of Spurs fan here! NBA Cup quarterfinals. 🏀\n\n<img src=\"uploads/2026/67833b96-5bd8-48e4-8a29-9e52b1cadbd7.jpg\" width=\"600\" height=\"600\" alt=\"A basketball game is being played in a packed indoor arena with the scoreboard showing 8 seconds remaining on the shot clock.\">\n",
+				"date_published": "2026-12-04T21:20:43-06:00",
+				"url": "https://www.manton.org/2026/12/04/spurs-in-dallas-lots-of.html",
+				"tags": ["Photos"]
+			},
+			{
+				"id": "http://manton.micro.blog/2026/12/04/more-bridging-announced-from-a.html",
+				
+				"content_html": "<p>More bridging <a href=\"https://blog.anew.social/bridging-short-form-video-and-events/\">announced from A New Social</a>, for videos:</p>\n<blockquote>\n<p>By bridging to Spark data types, short-form video Fediverse apps like Loops will now reach Spark users, and soon vice versa.</p>\n</blockquote>\n<p>Sounds great. I hope we see an expansion to HTTP live streaming across the social web too. Currently my longer videos can&rsquo;t be played in Mastodon.</p>\n",
+				"content_text": "More bridging [announced from A New Social](https://blog.anew.social/bridging-short-form-video-and-events/), for videos:\n\n> By bridging to Spark data types, short-form video Fediverse apps like Loops will now reach Spark users, and soon vice versa.\n\nSounds great. I hope we see an expansion to HTTP live streaming across the social web too. Currently my longer videos can't be played in Mastodon.\n",
+				"date_published": "2026-12-04T14:51:48-06:00",
+				"url": "https://www.manton.org/2026/12/04/more-bridging-announced-from-a.html"
+			},
+			{
+				"id": "http://manton.micro.blog/2026/12/04/move-to-microblog-i-added.html",
+				
+				"content_html": "<p>Move to Micro.blog! I added a new page at <a href=\"https://micro.blog/move\">micro.blog/move</a> with an overview of moving your blog or Mastodon account to Micro.blog. You can migrate posts, followers, and manage everything in one place at your own domain.</p>\n",
+				"content_text": "Move to Micro.blog! I added a new page at [micro.blog/move](https://micro.blog/move) with an overview of moving your blog or Mastodon account to Micro.blog. You can migrate posts, followers, and manage everything in one place at your own domain.\n",
+				"date_published": "2026-12-04T14:01:57-06:00",
+				"url": "https://www.manton.org/2026/12/04/move-to-microblog-i-added.html"
+			},
+			{
 				"id": "http://manton.micro.blog/2026/12/04/new-microblog-holiday-photo-challenge.html",
 				
 				"content_html": "<p>New Micro.blog holiday photo challenge starts on Monday. With&hellip; prizes? 🎁</p>\n",
