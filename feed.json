@@ -7,6 +7,191 @@
 	"items": [
 		
 			{
+				"id": "http://manton.micro.blog/2026/12/09/ryan-barrett-on-posting-quotes.html",
+				
+				"content_html": "<p><a href=\"https://snarfed.org/2026-12-09_57982\">Ryan Barrett</a> on posting quotes to his blog:</p>\n<blockquote>\n<p>Unlike traditional social networks, the IndieWeb effectively consider the entire web to be their network, not just a single silo, so web sites are much more capable of reposting pretty much anything.</p>\n</blockquote>\n<p>Many of my blog posts start as quotes. Like this one.</p>\n",
+				"content_text": "[Ryan Barrett](https://snarfed.org/2026-12-09_57982) on posting quotes to his blog:\n\n> Unlike traditional social networks, the IndieWeb effectively consider the entire web to be their network, not just a single silo, so web sites are much more capable of reposting pretty much anything.\n\nMany of my blog posts start as quotes. Like this one.\n",
+				"date_published": "2026-12-09T14:00:00-06:00",
+				"url": "https://www.manton.org/2026/12/09/ryan-barrett-on-posting-quotes.html"
+			},
+			{
+				"id": "http://manton.micro.blog/2026/12/09/with-the-nyt-shutting-down.html",
+				
+				"content_html": "<p>With the NYT shutting down their API next month, I&rsquo;m switching the book bestsellers list in Micro.blog and Epilogue to use the <a href=\"https://www.indiebound.org/bestseller-list-v2\">independent booksellers list</a> from the American Booksellers Association / IndieBound.org. Love indie bookstores.</p>\n",
+				"content_text": "With the NYT shutting down their API next month, I'm switching the book bestsellers list in Micro.blog and Epilogue to use the [independent booksellers list](https://www.indiebound.org/bestseller-list-v2) from the American Booksellers Association / IndieBound.org. Love indie bookstores.\n",
+				"date_published": "2026-12-09T13:13:14-06:00",
+				"url": "https://www.manton.org/2026/12/09/with-the-nyt-shutting-down.html"
+			},
+			{
+				"id": "http://manton.micro.blog/2026/12/09/kbtx-news-reported-on-opposition.html",
+				
+				"content_html": "<p><a href=\"https://www.kbtx.com/2026/12/08/hundreds-voice-opposition-proposed-226-billion-tsmc-project-brazos-county-town-hall/\">KBTX news reported</a> on opposition to plans for a TSMC plant near College Station:</p>\n<blockquote>\n<p>Frustration, anger, and emotional testimony filled the auditorium at College Station High School Monday night as hundreds of Brazos County residents demanded answers about a proposed $22.6 billion semiconductor manufacturing facility near Wellborn.</p>\n</blockquote>\n<p>Maybe we&rsquo;ve lost the plot because of the frustration around data centers. Obviously there should be transparency and community input, but <em>it&rsquo;s a good thing</em> to reduce our dependence on manufacturing in Taiwan. Hopefully they can work things out.</p>\n",
+				"content_text": "[KBTX news reported](https://www.kbtx.com/2026/12/08/hundreds-voice-opposition-proposed-226-billion-tsmc-project-brazos-county-town-hall/) on opposition to plans for a TSMC plant near College Station:\n\n> Frustration, anger, and emotional testimony filled the auditorium at College Station High School Monday night as hundreds of Brazos County residents demanded answers about a proposed $22.6 billion semiconductor manufacturing facility near Wellborn.\n\nMaybe we've lost the plot because of the frustration around data centers. Obviously there should be transparency and community input, but _it's a good thing_ to reduce our dependence on manufacturing in Taiwan. Hopefully they can work things out.\n",
+				"date_published": "2026-12-09T12:30:00-06:00",
+				"url": "https://www.manton.org/2026/12/09/kbtx-news-reported-on-opposition.html"
+			},
+			{
+				"id": "http://manton.micro.blog/2026/12/09/thanks-everyone-who-has-already.html",
+				
+				"content_html": "<p>Thanks everyone who has already participated in the photo challenge on Micro.blog! <a href=\"https://challenges.micro.blog/2026/12/08/winter-in-focus-day-comfort.html\">Today&rsquo;s prompt</a> is &ldquo;comfort&rdquo;. Still at the very beginning of the 12 days, so plenty of time to join by posting a photo to your blog.</p>\n",
+				"content_text": "Thanks everyone who has already participated in the photo challenge on Micro.blog! [Today's prompt](https://challenges.micro.blog/2026/12/08/winter-in-focus-day-comfort.html) is \"comfort\". Still at the very beginning of the 12 days, so plenty of time to join by posting a photo to your blog.\n",
+				"date_published": "2026-12-09T11:41:57-06:00",
+				"url": "https://www.manton.org/2026/12/09/thanks-everyone-who-has-already.html"
+			},
+			{
+				"id": "http://manton.micro.blog/2026/12/09/another-neat-font-from-dan.html",
+				
+				"content_html": "<p><a href=\"https://simplebits.com/n/flyrail-pre-release/\">Another neat font</a> from Dan Cederholm. I love seeing his fonts and wish I had a place to use them.</p>\n<blockquote>\n<p>Flyrail is an all-caps, sans-serif display font inspired by some hand-lettering found on vintage American Flyer model train cars.</p>\n</blockquote>\n",
+				"content_text": "[Another neat font](https://simplebits.com/n/flyrail-pre-release/) from Dan Cederholm. I love seeing his fonts and wish I had a place to use them.\n\n> Flyrail is an all-caps, sans-serif display font inspired by some hand-lettering found on vintage American Flyer model train cars.\n",
+				"date_published": "2026-12-09T11:15:00-06:00",
+				"url": "https://www.manton.org/2026/12/09/another-neat-font-from-dan.html"
+			},
+			{
+				"id": "http://manton.micro.blog/2026/12/09/model-train-and-village-at.html",
+				
+				"content_html": "<p>Model train and village at Lazarus Brewing. 🎄</p>\n<img src=\"https://cdn.uploads.micro.blog/10/2026/ad5963c2-7c8d-4b59-b5d9-b4005ee4f0ac.jpg\" alt=\"A miniature Christmas-themed train set with white ceramic houses and trees surrounded by cotton snow on a wooden surface with a red background is displayed.\">\n",
+				"content_text": "Model train and village at Lazarus Brewing. 🎄\n\n<img src=\"https://cdn.uploads.micro.blog/10/2026/ad5963c2-7c8d-4b59-b5d9-b4005ee4f0ac.jpg\" alt=\"A miniature Christmas-themed train set with white ceramic houses and trees surrounded by cotton snow on a wooden surface with a red background is displayed.\">\n",
+				"date_published": "2026-12-09T11:00:00-06:00",
+				"url": "https://www.manton.org/2026/12/09/model-train-and-village-at.html",
+				"tags": ["Photos"]
+			},
+			{
+				"id": "http://manton.micro.blog/2026/12/09/patrick-rhone-blogging-that-today.html",
+				
+				"content_html": "<p><a href=\"https://www.thecramped.com/its-journal-day-2/\">Patrick Rhone blogging</a> that today is Journal Day:</p>\n<blockquote>\n<p>The idea is simple – a day for celebrating journaling in whatever form that takes for you, preparing any new ones for the coming year, and once again committing to the practice.</p>\n</blockquote>\n<p>Nice reminder to take even a few minutes today to write.</p>\n",
+				"content_text": "[Patrick Rhone blogging](https://www.thecramped.com/its-journal-day-2/) that today is Journal Day:\n\n> The idea is simple – a day for celebrating journaling in whatever form that takes for you, preparing any new ones for the coming year, and once again committing to the practice.\n\nNice reminder to take even a few minutes today to write.\n",
+				"date_published": "2026-12-09T10:45:00-06:00",
+				"url": "https://www.manton.org/2026/12/09/patrick-rhone-blogging-that-today.html"
+			},
+			{
+				"id": "http://manton.micro.blog/2026/12/09/this-blog-post-from-rogue.html",
+				
+				"content_html": "<p><a href=\"https://weblog.rogueamoeba.com/2026/12/09/soundsource-6-3-and-new-macos-permissions/\">This blog post from Rogue Amoeba</a> about SoundSource highlights how over-the-top the new scare sheets in macOS are. SoundSource routes audio! It&rsquo;s not reading your email, Slack message, and photos:</p>\n<blockquote>\n<p>This dialog implies that the app will access frightening amounts of personal data. SoundSource most certainly does not.</p>\n</blockquote>\n",
+				"content_text": "[This blog post from Rogue Amoeba](https://weblog.rogueamoeba.com/2026/12/09/soundsource-6-3-and-new-macos-permissions/) about SoundSource highlights how over-the-top the new scare sheets in macOS are. SoundSource routes audio! It's not reading your email, Slack message, and photos:\n\n> This dialog implies that the app will access frightening amounts of personal data. SoundSource most certainly does not.\n",
+				"date_published": "2026-12-09T10:24:54-06:00",
+				"url": "https://www.manton.org/2026/12/09/this-blog-post-from-rogue.html"
+			},
+			{
+				"id": "http://manton.micro.blog/2026/12/08/spurs-might-win-this-game.html",
+				
+				"content_html": "<p>Spurs might win this game but it feels costly, with Dylan and Keldon both hurt and a few other players banged up. 🏀</p>\n",
+				"content_text": "Spurs might win this game but it feels costly, with Dylan and Keldon both hurt and a few other players banged up. 🏀\n",
+				"date_published": "2026-12-08T23:06:12-06:00",
+				"url": "https://www.manton.org/2026/12/08/spurs-might-win-this-game.html"
+			},
+			{
+				"id": "http://manton.micro.blog/2026/12/08/quick-video-to-mark-the.html",
+				
+				"content_html": "<p>Quick video to mark the first day of the photo challenge, with a little info on the notebook giveaway. 📙</p>\n<p><video src=\"https://cdn.uploads.micro.mov/10/2026/holiday-notebook/playlist.m3u8\" poster=\"https://cdn.uploads.micro.blog/10/2026/frames/1914934-16-5415d2.jpg\" width=\"1080\" height=\"1080\" controls=\"controls\" playsinline=\"playsinline\" preload=\"metadata\"></video></p>\n",
+				"content_text": "Quick video to mark the first day of the photo challenge, with a little info on the notebook giveaway. 📙\n\n<video src=\"https://cdn.uploads.micro.mov/10/2026/holiday-notebook/playlist.m3u8\" poster=\"https://cdn.uploads.micro.blog/10/2026/frames/1914934-16-5415d2.jpg\" width=\"1080\" height=\"1080\" controls=\"controls\" playsinline=\"playsinline\" preload=\"metadata\"></video>\n",
+				"date_published": "2026-12-08T19:28:21-06:00",
+				"url": "https://www.manton.org/2026/12/08/quick-video-to-mark-the.html",
+				"tags": ["Videos"]
+			},
+			{
+				"id": "http://manton.micro.blog/2026/12/08/gnome-tree-ornament-for-first.html",
+				
+				"content_html": "<p>Gnome tree ornament for first day of the Micro.blog photo challenge, “knitted”. 🧶</p>\n<img src=\"https://cdn.uploads.micro.blog/10/2026/c14dd126-aa98-43e4-a1f0-4ff85ba0c4ee.jpg\" width=\"600\" height=\"600\" alt=\"A knitted gnome ornament with a red hat, white beard, and gray nose hangs on a green Christmas tree decorated with white string lights.\">\n",
+				"content_text": "Gnome tree ornament for first day of the Micro.blog photo challenge, “knitted”. 🧶\n\n\n<img src=\"https://cdn.uploads.micro.blog/10/2026/c14dd126-aa98-43e4-a1f0-4ff85ba0c4ee.jpg\" width=\"600\" height=\"600\" alt=\"A knitted gnome ornament with a red hat, white beard, and gray nose hangs on a green Christmas tree decorated with white string lights.\">\n",
+				"date_published": "2026-12-08T18:50:34-06:00",
+				"url": "https://www.manton.org/2026/12/08/gnome-tree-ornament-for-first.html",
+				"tags": ["Photos"]
+			},
+			{
+				"id": "http://manton.micro.blog/2026/12/08/love-seeing-the-knitted-photos.html",
+				
+				"content_html": "<p>Love seeing the “knitted” photos showing up in my timeline so far. We’ll collect all of them together as the photo challenge goes on. Check out <a href=\"https://challenges.micro.blog/\">the Micro.blog challenges blog</a> for the announcement.</p>\n",
+				"content_text": "Love seeing the “knitted” photos showing up in my timeline so far. We’ll collect all of them together as the photo challenge goes on. Check out [the Micro.blog challenges blog](https://challenges.micro.blog/) for the announcement.\n",
+				"date_published": "2026-12-08T14:22:37-06:00",
+				"url": "https://www.manton.org/2026/12/08/love-seeing-the-knitted-photos.html"
+			},
+			{
+				"id": "http://manton.micro.blog/2026/12/08/daniel-jalkut-teases-his-upcoming.html",
+				
+				"content_html": "<p>Daniel Jalkut <a href=\"https://danielpunkass.micro.blog/2026/12/08/ai-is-definitely-magic-but.html\">teases his upcoming new Mac app</a>, in the context of writing about AI and how iteration still takes a while:</p>\n<blockquote>\n<p>AI is definitely magic, but it needs a human hand. I’ve spent about two months leaning on AI to help me build a major new product that I think will be best of class for the Mac.</p>\n</blockquote>\n",
+				"content_text": "Daniel Jalkut [teases his upcoming new Mac app](https://danielpunkass.micro.blog/2026/12/08/ai-is-definitely-magic-but.html), in the context of writing about AI and how iteration still takes a while:\n\n> AI is definitely magic, but it needs a human hand. I’ve spent about two months leaning on AI to help me build a major new product that I think will be best of class for the Mac.\n",
+				"date_published": "2026-12-08T12:29:49-06:00",
+				"url": "https://www.manton.org/2026/12/08/daniel-jalkut-teases-his-upcoming.html",
+				"tags": ["Artificial Intelligence"]
+			},
+			{
+				"id": "http://manton.micro.blog/2026/12/08/ive-noticed-that-sign-in.html",
+				
+				"content_html": "<p>I&rsquo;ve noticed that <em>Sign in with Apple</em> seems to frequently lock my Apple account when I use it to sign into other websites. It&rsquo;s discouraging me from using it in more places.</p>\n",
+				"content_text": "I've noticed that _Sign in with Apple_ seems to frequently lock my Apple account when I use it to sign into other websites. It's discouraging me from using it in more places.\n",
+				"date_published": "2026-12-08T12:13:12-06:00",
+				"url": "https://www.manton.org/2026/12/08/ive-noticed-that-sign-in.html"
+			},
+			{
+				"id": "http://manton.micro.blog/2026/12/08/updated-microblog-on-the-web.html",
+				
+				"content_html": "<p>Updated Micro.blog on the web today with new options for movies. It&rsquo;s now easier to see just your movie-related blog posts. There&rsquo;s also a new Watchlist tab to keep track of movies or TV shows you want to watch and then blog about. Letterboxd file import will populate your watchlist.</p>\n<img src=\"https://cdn.uploads.micro.blog/10/2026/paste-f8270bd1.png\" width=\"600\" height=\"411\" alt=\"A list of blog entries about various movies and TV shows, including comments and viewing dates, is displayed on a web page.\">\n",
+				"content_text": "Updated Micro.blog on the web today with new options for movies. It's now easier to see just your movie-related blog posts. There's also a new Watchlist tab to keep track of movies or TV shows you want to watch and then blog about. Letterboxd file import will populate your watchlist.\n\n<img src=\"https://cdn.uploads.micro.blog/10/2026/paste-f8270bd1.png\" width=\"600\" height=\"411\" alt=\"A list of blog entries about various movies and TV shows, including comments and viewing dates, is displayed on a web page.\">\n",
+				"date_published": "2026-12-08T10:30:00-06:00",
+				"url": "https://www.manton.org/2026/12/08/updated-microblog-on-the-web.html",
+				"tags": ["Photos"]
+			},
+			{
+				"id": "http://manton.micro.blog/2026/12/08/way-behind-my-reading-goals.html",
+				
+				"content_html": "<p>Way behind my reading goals again as you can see in this screenshot from Micro.blog for Mac. I think I will finish a couple books before the month is over. Would take a lot of extra reading time to hit 20.</p>\n<img src=\"https://cdn.uploads.micro.blog/10/2026/paste-22c1a624.png\" alt=\"A reading progress interface displays books currently being read, a list of books to read, and a dropdown menu showing reading goals and progress for multiple years.\">\n",
+				"content_text": "Way behind my reading goals again as you can see in this screenshot from Micro.blog for Mac. I think I will finish a couple books before the month is over. Would take a lot of extra reading time to hit 20.\n\n<img src=\"https://cdn.uploads.micro.blog/10/2026/paste-22c1a624.png\" alt=\"A reading progress interface displays books currently being read, a list of books to read, and a dropdown menu showing reading goals and progress for multiple years.\">\n",
+				"date_published": "2026-12-08T10:15:00-06:00",
+				"url": "https://www.manton.org/2026/12/08/way-behind-my-reading-goals.html",
+				"tags": ["Photos"]
+			},
+			{
+				"id": "http://manton.micro.blog/2026/12/08/in-my-last-post-you.html",
+				
+				"content_html": "<p>In my last post, you can see a recent improvement to Micro.blog&rsquo;s automatic Bluesky threading. I often have blog posts that follow the format: intro, block quote, more commentary. If the quote has to be split, it now re-opens the quotation mark so it&rsquo;s more readable.</p>\n<img src=\"https://cdn.uploads.micro.blog/10/2026/paste-416b09e7.png\" width=\"600\" height=\"356\" alt=\"Screenshot of thread on Bluesky with two posts and the quote starting in one post and continuing in the next post.\">\n",
+				"content_text": "In my last post, you can see a recent improvement to Micro.blog's automatic Bluesky threading. I often have blog posts that follow the format: intro, block quote, more commentary. If the quote has to be split, it now re-opens the quotation mark so it's more readable.\n\n<img src=\"https://cdn.uploads.micro.blog/10/2026/paste-416b09e7.png\" width=\"600\" height=\"356\" alt=\"Screenshot of thread on Bluesky with two posts and the quote starting in one post and continuing in the next post.\">\n",
+				"date_published": "2026-12-08T09:33:02-06:00",
+				"url": "https://www.manton.org/2026/12/08/in-my-last-post-you.html",
+				"tags": ["Photos"]
+			},
+			{
+				"id": "http://manton.micro.blog/2026/12/08/dave-winer-is-considering-drastic.html",
+				
+				"content_html": "<p><a href=\"http://scripting.com/2026/12/08/142036.html?title=changeIsComingAtScriptingNews\">Dave Winer is considering drastic changes to scripting.com</a> because of frustration with how Google is fighting against plain HTTP:</p>\n<blockquote>\n<p>And as you can see by the support my writer&rsquo;s web concept has gotten and that&rsquo;s just beginning, I think you want me to be spending my time building that new web, not repairing more destruction brought on by Google.</p>\n</blockquote>\n<p>Big companies are always giving us indies more work to do, whether it&rsquo;s Google here or Apple with the App Store, Liquid Glass, etc. They break things and we have to pick up the pieces.</p>\n",
+				"content_text": "[Dave Winer is considering drastic changes to scripting.com](http://scripting.com/2026/12/08/142036.html?title=changeIsComingAtScriptingNews) because of frustration with how Google is fighting against plain HTTP:\n\n> And as you can see by the support my writer's web concept has gotten and that's just beginning, I think you want me to be spending my time building that new web, not repairing more destruction brought on by Google.\n\nBig companies are always giving us indies more work to do, whether it's Google here or Apple with the App Store, Liquid Glass, etc. They break things and we have to pick up the pieces.\n",
+				"date_published": "2026-12-08T09:21:05-06:00",
+				"url": "https://www.manton.org/2026/12/08/dave-winer-is-considering-drastic.html",
+				"tags": ["App Store"]
+			},
+			{
+				"id": "http://manton.micro.blog/2026/12/08/the-winter-in-focus-photo.html",
+				
+				"content_html": "<p>The <strong>Winter in Focus</strong> photo challenge on Micro.blog starts today! The blog post <a href=\"https://challenges.micro.blog/2026/12/08/winter-in-focus-let-the.html\">over on the challenges blog</a> has the details. We&rsquo;re also doing a giveaway: custom notebooks from  Leuchtturm1917 with the Micro.blog logo. More on those later. 📷</p>\n",
+				"content_text": "The **Winter in Focus** photo challenge on Micro.blog starts today! The blog post [over on the challenges blog](https://challenges.micro.blog/2026/12/08/winter-in-focus-let-the.html) has the details. We're also doing a giveaway: custom notebooks from  Leuchtturm1917 with the Micro.blog logo. More on those later. 📷\n",
+				"date_published": "2026-12-08T08:55:20-06:00",
+				"url": "https://www.manton.org/2026/12/08/the-winter-in-focus-photo.html"
+			},
+			{
+				"id": "http://manton.micro.blog/2026/12/07/i-dont-have-strong-feelings.html",
+				
+				"content_html": "<p>I don&rsquo;t have strong feelings about NYT acquiring Letterboxd beyond what <a href=\"https://www.manton.org/2026/11/05/the-new-york-times-is.html\">I blogged last month</a>. But some people clearly do. Currently Micro.blog can process Letterboxd RSS feeds, and people have asked for a full import, so we&rsquo;ll add it. Soon.</p>\n",
+				"content_text": "I don't have strong feelings about NYT acquiring Letterboxd beyond what [I blogged last month](https://www.manton.org/2026/11/05/the-new-york-times-is.html). But some people clearly do. Currently Micro.blog can process Letterboxd RSS feeds, and people have asked for a full import, so we'll add it. Soon.\n",
+				"date_published": "2026-12-07T21:17:40-06:00",
+				"url": "https://www.manton.org/2026/12/07/i-dont-have-strong-feelings.html"
+			},
+			{
+				"id": "http://manton.micro.blog/2026/12/07/added-an-update-to-the.html",
+				
+				"content_html": "<p>Added an update to the end of <a href=\"https://www.manton.org/2026/12/07/interoperable-context.html\">my blog post about Interoperable Context</a> after a comment from Steph Ango. The design threw me off, but the design was a key part of it.</p>\n<p>Interesting to consider who and what causes &ldquo;own&rdquo; certain names and concepts.</p>\n",
+				"content_text": "Added an update to the end of [my blog post about Interoperable Context](https://www.manton.org/2026/12/07/interoperable-context.html) after a comment from Steph Ango. The design threw me off, but the design was a key part of it.\n\nInteresting to consider who and what causes \"own\" certain names and concepts.\n",
+				"date_published": "2026-12-07T16:44:33-06:00",
+				"url": "https://www.manton.org/2026/12/07/added-an-update-to-the.html"
+			},
+			{
+				"id": "http://manton.micro.blog/2026/12/07/interoperable-context.html",
+				"title": "Interoperable Context",
+				"content_html": "<p><a href=\"https://interoperable.md/\">Interoperable Context</a> is an open letter arguing that interoperability starts with files you control. It was created by Obsidian&rsquo;s Steph Ango:</p>\n<blockquote>\n<p>When your data is stored by a third party, connecting two apps through an API is <em>not</em> interoperability. It’s permissioned access.</p>\n</blockquote>\n<p>I like the spirit of this letter, but I don&rsquo;t agree on all of the details. Open APIs <em>are</em> an important part of interoperability. The problem is closed APIs from silos like Meta&rsquo;s Threads where a developer must be approved for access.</p>\n<p>More from the website:</p>\n<blockquote>\n<p>Real interoperability already exists, and it needs no committee. It comes from open formats that you own. Plain text, Markdown, JSON, CSV, SQLite. Any app or agent can read a folder of files offline, without login or API key.</p>\n</blockquote>\n<p>This makes sense for Mac apps and AI agents that can use local files. Someone who does a lot of work from mobile, though, is also going to need to rely on cloud sync and open APIs.</p>\n<p>I&rsquo;m a little confused about the scope of Interoperable Context because it links to <a href=\"https://interoperable-context.org/letter\">a second website with the same name and nearly identical design</a>, more explicitly focused around AI agents and listing collaborators like OpenAI, Notion, and Nvidia. It&rsquo;s not clear whether Steph and Obsidian are making a broad statement about sync, or mostly thinking about AI.</p>\n<p><strong>Update:</strong> Steph Ango clarified in the comments that his <code>interoperable.md</code> is a <em>response</em> to <code>interoperable-context.org</code>. They have the same name and design not because they’re sister sites, but because Steph wanted to push back on big tech claiming the term “interoperable” for itself.</p>\n",
+				"content_text": "[Interoperable Context](https://interoperable.md/) is an open letter arguing that interoperability starts with files you control. It was created by Obsidian's Steph Ango:\n\n> When your data is stored by a third party, connecting two apps through an API is _not_ interoperability. It’s permissioned access.\n\nI like the spirit of this letter, but I don't agree on all of the details. Open APIs _are_ an important part of interoperability. The problem is closed APIs from silos like Meta's Threads where a developer must be approved for access.\n\nMore from the website:\n\n> Real interoperability already exists, and it needs no committee. It comes from open formats that you own. Plain text, Markdown, JSON, CSV, SQLite. Any app or agent can read a folder of files offline, without login or API key.\n\nThis makes sense for Mac apps and AI agents that can use local files. Someone who does a lot of work from mobile, though, is also going to need to rely on cloud sync and open APIs.\n\nI'm a little confused about the scope of Interoperable Context because it links to [a second website with the same name and nearly identical design](https://interoperable-context.org/letter), more explicitly focused around AI agents and listing collaborators like OpenAI, Notion, and Nvidia. It's not clear whether Steph and Obsidian are making a broad statement about sync, or mostly thinking about AI.\n\n**Update:** Steph Ango clarified in the comments that his `interoperable.md` is a _response_ to `interoperable-context.org`. They have the same name and design not because they’re sister sites, but because Steph wanted to push back on big tech claiming the term “interoperable” for itself.\n",
+				"date_published": "2026-12-07T16:24:11-06:00",
+				"url": "https://www.manton.org/2026/12/07/interoperable-context.html",
+				"tags": ["Essays"]
+			},
+			{
 				"id": "http://manton.micro.blog/2026/12/07/with-all-the-news-about.html",
 				
 				"content_html": "<p>With all the news about Nvidia, I&rsquo;ve been taking time to dig into more little details so my posts are rooted in facts. Something I find fascinating that Clem Delangue of Hugging Face has pointed out recently: OpenAI and Anthropic each alone have about as much compute as in all of China. Crazy scale.</p>\n",
@@ -166,8 +351,8 @@
 			{
 				"id": "http://manton.micro.blog/2026/12/04/spurs-in-dallas-lots-of.html",
 				
-				"content_html": "<p>Spurs in Dallas. Lots of Spurs fan here! NBA Cup quarterfinals. 🏀</p>\n<img src=\"uploads/2026/67833b96-5bd8-48e4-8a29-9e52b1cadbd7.jpg\" width=\"600\" height=\"600\" alt=\"A basketball game is being played in a packed indoor arena with the scoreboard showing 8 seconds remaining on the shot clock.\">\n",
-				"content_text": "Spurs in Dallas. Lots of Spurs fan here! NBA Cup quarterfinals. 🏀\n\n<img src=\"uploads/2026/67833b96-5bd8-48e4-8a29-9e52b1cadbd7.jpg\" width=\"600\" height=\"600\" alt=\"A basketball game is being played in a packed indoor arena with the scoreboard showing 8 seconds remaining on the shot clock.\">\n",
+				"content_html": "<p>Spurs in Dallas. Lots of Spurs fan here! NBA Cup quarterfinals. 🏀</p>\n<img src=\"https://cdn.uploads.micro.blog/10/2026/67833b96-5bd8-48e4-8a29-9e52b1cadbd7.jpg\" width=\"600\" height=\"600\" alt=\"A basketball game is being played in a packed indoor arena with the scoreboard showing 8 seconds remaining on the shot clock.\">\n",
+				"content_text": "Spurs in Dallas. Lots of Spurs fan here! NBA Cup quarterfinals. 🏀\n\n<img src=\"https://cdn.uploads.micro.blog/10/2026/67833b96-5bd8-48e4-8a29-9e52b1cadbd7.jpg\" width=\"600\" height=\"600\" alt=\"A basketball game is being played in a packed indoor arena with the scoreboard showing 8 seconds remaining on the shot clock.\">\n",
 				"date_published": "2026-12-04T21:20:43-06:00",
 				"url": "https://www.manton.org/2026/12/04/spurs-in-dallas-lots-of.html",
 				"tags": ["Photos"]
@@ -574,8 +759,8 @@
 			{
 				"id": "http://manton.micro.blog/2026/11/26/this-is-a-fun-logo.html",
 				
-				"content_html": "<p>This is a fun logo. Black Cat Coffee in Lafayette. ☕️</p>\n<img src=\"https://cdn.uploads.micro.blog/10/2026/ad173ac2-de2f-49eb-a6ae-c06709c25703.jpg\" width=\"600\" height=\"600\" alt=\"A large sign on a dark building wall displays the text Black Cat Coffee House with a steaming coffee cup featuring a black cat inside the cup.\">\n",
-				"content_text": "This is a fun logo. Black Cat Coffee in Lafayette. ☕️\n\n<img src=\"https://cdn.uploads.micro.blog/10/2026/ad173ac2-de2f-49eb-a6ae-c06709c25703.jpg\" width=\"600\" height=\"600\" alt=\"A large sign on a dark building wall displays the text Black Cat Coffee House with a steaming coffee cup featuring a black cat inside the cup.\">\n",
+				"content_html": "<p>This is a fun logo. Black Cat Coffee in Lafayette. ☕️</p>\n<img src=\"uploads/2026/ad173ac2-de2f-49eb-a6ae-c06709c25703.jpg\" width=\"600\" height=\"600\" alt=\"A large sign on a dark building wall displays the text Black Cat Coffee House with a steaming coffee cup featuring a black cat inside the cup.\">\n",
+				"content_text": "This is a fun logo. Black Cat Coffee in Lafayette. ☕️\n\n<img src=\"uploads/2026/ad173ac2-de2f-49eb-a6ae-c06709c25703.jpg\" width=\"600\" height=\"600\" alt=\"A large sign on a dark building wall displays the text Black Cat Coffee House with a steaming coffee cup featuring a black cat inside the cup.\">\n",
 				"date_published": "2026-11-26T15:06:41-06:00",
 				"url": "https://www.manton.org/2026/11/26/this-is-a-fun-logo.html",
 				"tags": ["Photos","Coffee"]
@@ -1015,8 +1200,8 @@
 			{
 				"id": "http://manton.micro.blog/2026/11/18/weve-been-thinking-a-lot.html",
 				
-				"content_html": "<p>We&rsquo;ve been thinking a lot about our dog as he gets older. He had 8 brothers and sisters when we adopted him as a pup, and we just heard that all except 1 have passed away. Hoping for a couple more years. Here&rsquo;s a photo from earlier this month of him really wanting one of my fries.</p>\n<img src=\"uploads/2026/ollie-chick-fil-a.jpg\" alt=\"A man sitting at an outdoor table is smiling at a white dog while holding a Chick-fil-A fry, with sauce packets on the table.\">\n",
-				"content_text": "We've been thinking a lot about our dog as he gets older. He had 8 brothers and sisters when we adopted him as a pup, and we just heard that all except 1 have passed away. Hoping for a couple more years. Here's a photo from earlier this month of him really wanting one of my fries.\n\n<img src=\"uploads/2026/ollie-chick-fil-a.jpg\" alt=\"A man sitting at an outdoor table is smiling at a white dog while holding a Chick-fil-A fry, with sauce packets on the table.\">\n",
+				"content_html": "<p>We&rsquo;ve been thinking a lot about our dog as he gets older. He had 8 brothers and sisters when we adopted him as a pup, and we just heard that all except 1 have passed away. Hoping for a couple more years. Here&rsquo;s a photo from earlier this month of him really wanting one of my fries.</p>\n<img src=\"https://cdn.uploads.micro.blog/10/2026/ollie-chick-fil-a.jpg\" alt=\"A man sitting at an outdoor table is smiling at a white dog while holding a Chick-fil-A fry, with sauce packets on the table.\">\n",
+				"content_text": "We've been thinking a lot about our dog as he gets older. He had 8 brothers and sisters when we adopted him as a pup, and we just heard that all except 1 have passed away. Hoping for a couple more years. Here's a photo from earlier this month of him really wanting one of my fries.\n\n<img src=\"https://cdn.uploads.micro.blog/10/2026/ollie-chick-fil-a.jpg\" alt=\"A man sitting at an outdoor table is smiling at a white dog while holding a Chick-fil-A fry, with sauce packets on the table.\">\n",
 				"date_published": "2026-11-18T12:24:35-06:00",
 				"url": "https://www.manton.org/2026/11/18/weve-been-thinking-a-lot.html",
 				"tags": ["Photos"]
