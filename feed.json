@@ -7,6 +7,64 @@
 	"items": [
 		
 			{
+				"id": "http://manton.micro.blog/2026/12/12/downtown-austin-is-flooded-with.html",
+				
+				"content_html": "<p>Downtown Austin is flooded with self-driving cars now. Waymo, Tesla, and Zoox. I&rsquo;d actually like to ride in the Zoox, when they&rsquo;re live for everyone&hellip; Such a funny design.</p>\n",
+				"content_text": "Downtown Austin is flooded with self-driving cars now. Waymo, Tesla, and Zoox. I'd actually like to ride in the Zoox, when they're live for everyone... Such a funny design.\n",
+				"date_published": "2026-12-12T15:14:57-06:00",
+				"url": "https://www.manton.org/2026/12/12/downtown-austin-is-flooded-with.html"
+			},
+			{
+				"id": "http://manton.micro.blog/2026/12/12/it-can-be-easy-in.html",
+				
+				"content_html": "<p>It can be easy in the moment to feel like things will never change. What was popular will always be popular. The people who were hated will always be hated.</p>\n<p>I&rsquo;m reminded of this while watching the slow reversal of villains in the AI world. Dario Amodei is now the guy people are worried about.</p>\n",
+				"content_text": "It can be easy in the moment to feel like things will never change. What was popular will always be popular. The people who were hated will always be hated.\n\nI'm reminded of this while watching the slow reversal of villains in the AI world. Dario Amodei is now the guy people are worried about.\n",
+				"date_published": "2026-12-12T14:00:00-06:00",
+				"url": "https://www.manton.org/2026/12/12/it-can-be-easy-in.html",
+				"tags": ["Artificial Intelligence"]
+			},
+			{
+				"id": "http://manton.micro.blog/2026/12/12/working-more-on-sunlit-for.html",
+				
+				"content_html": "<p>Working more on <a href=\"https://sunlit.io/\">Sunlit</a> for Android. I&rsquo;d like to ship it on Monday, about midway through our photo challenge. We&rsquo;ll do a very short open beta, which you can <a href=\"https://play.google.com/store/apps/details?id=blog.micro.sunlit\">sign up for here</a>&hellip; but not yet, still being reviewed by Google.</p>\n",
+				"content_text": "Working more on [Sunlit](https://sunlit.io/) for Android. I'd like to ship it on Monday, about midway through our photo challenge. We'll do a very short open beta, which you can [sign up for here](https://play.google.com/store/apps/details?id=blog.micro.sunlit)... but not yet, still being reviewed by Google.\n",
+				"date_published": "2026-12-12T13:26:11-06:00",
+				"url": "https://www.manton.org/2026/12/12/working-more-on-sunlit-for.html"
+			},
+			{
+				"id": "http://manton.micro.blog/2026/12/12/no-reveal-of-the-openai.html",
+				
+				"content_html": "<p><a href=\"https://fortune.com/2026/12/11/openai-will-not-reveal-hardware-device-in-2026-as-planned-ceo-sam-altman-says-leaks-could-start-to-happen/\">No reveal</a> of the OpenAI device until next year:</p>\n<blockquote>\n<p>While sales of the device were not expected until sometime in 2027, OpenAI confirmed to Fortune that the company no longer plans to take the wraps off the device this year.</p>\n</blockquote>\n<p>I think this is going to be more unique than people expect. If it was a simple speaker or gadget like the Muse Charm, they would&rsquo;ve shipped by now.</p>\n",
+				"content_text": "[No reveal](https://fortune.com/2026/12/11/openai-will-not-reveal-hardware-device-in-2026-as-planned-ceo-sam-altman-says-leaks-could-start-to-happen/) of the OpenAI device until next year:\n\n> While sales of the device were not expected until sometime in 2027, OpenAI confirmed to Fortune that the company no longer plans to take the wraps off the device this year.\n\nI think this is going to be more unique than people expect. If it was a simple speaker or gadget like the Muse Charm, they would've shipped by now.\n",
+				"date_published": "2026-12-12T12:30:00-06:00",
+				"url": "https://www.manton.org/2026/12/12/no-reveal-of-the-openai.html"
+			},
+			{
+				"id": "http://manton.micro.blog/2026/12/12/dave-winer-previewing-some-of.html",
+				
+				"content_html": "<p><a href=\"http://scripting.com/2026/12/12/154328.html?title=editThisPageIn2026\">Dave Winer previewing</a> some of his new work with BonBon:</p>\n<blockquote>\n<p>Yesterday we started testing, with a group of friends, a new feature for BonBon and the Markdown web, the ability to write while browsing the web, as TBL described in his 2005 interview. Everything in the current release works, including the Edit this Page button, patterned after the one in Manila in 1999.</p>\n</blockquote>\n<p>I was surprised when I searched my blog for &ldquo;edit this page&rdquo; that there are no matches, although there are links to blogs hosted on editthispage.com. Brent Simmons actually talked about this era <a href=\"https://book.micro.blog/interview-brent-simmons/\">in the interview for my book</a>.</p>\n",
+				"content_text": "[Dave Winer previewing](http://scripting.com/2026/12/12/154328.html?title=editThisPageIn2026) some of his new work with BonBon:\n\n> Yesterday we started testing, with a group of friends, a new feature for BonBon and the Markdown web, the ability to write while browsing the web, as TBL described in his 2005 interview. Everything in the current release works, including the Edit this Page button, patterned after the one in Manila in 1999.\n\nI was surprised when I searched my blog for \"edit this page\" that there are no matches, although there are links to blogs hosted on editthispage.com. Brent Simmons actually talked about this era [in the interview for my book](https://book.micro.blog/interview-brent-simmons/).\n",
+				"date_published": "2026-12-12T12:01:06-06:00",
+				"url": "https://www.manton.org/2026/12/12/dave-winer-previewing-some-of.html"
+			},
+			{
+				"id": "http://manton.micro.blog/2026/12/12/looking-back-at-my-post.html",
+				
+				"content_html": "<p>Looking back at <a href=\"https://www.manton.org/2026/12/11/app-store-disruption-and-agents.html\">my post yesterday</a> about AI and app disruption, I don’t think I made the case strongly enough. The problem isn’t just apps. It’s the App Store.</p>\n<p>Imagine saying “make me a new app that does&hellip;” and it creates it and installs it as an app. Like the web, no gatekeeper.</p>\n",
+				"content_text": "Looking back at [my post yesterday](https://www.manton.org/2026/12/11/app-store-disruption-and-agents.html) about AI and app disruption, I don’t think I made the case strongly enough. The problem isn’t just apps. It’s the App Store.\n\nImagine saying “make me a new app that does...” and it creates it and installs it as an app. Like the web, no gatekeeper.\n",
+				"date_published": "2026-12-12T11:32:09-06:00",
+				"url": "https://www.manton.org/2026/12/12/looking-back-at-my-post.html",
+				"tags": ["Artificial Intelligence","App Store"]
+			},
+			{
+				"id": "http://manton.micro.blog/2026/12/11/nice-to-make-the-nba.html",
+				
+				"content_html": "<p>Nice to make the NBA cup final two years in a row, but this week has been too full of mishaps for the Spurs. Too many injuries. Those offensive rebounds late in the game were killing us too. Now back to the regular season! 🏀</p>\n",
+				"content_text": "Nice to make the NBA cup final two years in a row, but this week has been too full of mishaps for the Spurs. Too many injuries. Those offensive rebounds late in the game were killing us too. Now back to the regular season! 🏀\n",
+				"date_published": "2026-12-11T21:43:38-06:00",
+				"url": "https://www.manton.org/2026/12/11/nice-to-make-the-nba.html"
+			},
+			{
 				"id": "http://manton.micro.blog/2026/12/11/tough-first-half-in-spursceltics.html",
 				
 				"content_html": "<p>Tough first half in Spurs/Celtics for the cup final. Wemby is good, but too many missed shots from the guards and too many turnovers. Wonder if Dylan Harper isn’t really 100%. 🏀</p>\n",
