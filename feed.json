@@ -7,6 +7,31 @@
 	"items": [
 		
 			{
+				"id": "http://manton.micro.blog/2026/12/14/in-the-future-everyone-will.html",
+				
+				"content_html": "<p>In the future, everyone will be famously hacked for 15 minutes.</p>\n",
+				"content_text": "In the future, everyone will be famously hacked for 15 minutes.\n",
+				"date_published": "2026-12-14T23:20:26-06:00",
+				"url": "https://www.manton.org/2026/12/14/in-the-future-everyone-will.html"
+			},
+			{
+				"id": "http://manton.micro.blog/2026/12/14/heading-out-for-dinner-after.html",
+				
+				"content_html": "<p>Heading out for dinner after a long day at the computer. This is a shot of Austin from the highway, for “winter sky” in the photo challenge.</p>\n<img src=\"uploads/2026/e1620cee-a014-426f-8d51-78250b54d9c3.jpg\" width=\"599\" height=\"600\" alt=\"\">\n",
+				"content_text": "Heading out for dinner after a long day at the computer. This is a shot of Austin from the highway, for “winter sky” in the photo challenge.\n\n<img src=\"uploads/2026/e1620cee-a014-426f-8d51-78250b54d9c3.jpg\" width=\"599\" height=\"600\" alt=\"\">\n",
+				"date_published": "2026-12-14T17:49:44-06:00",
+				"url": "https://www.manton.org/2026/12/14/heading-out-for-dinner-after.html",
+				"tags": ["Photos"]
+			},
+			{
+				"id": "http://manton.micro.blog/2026/12/14/microblog-was-hacked-much-worse.html",
+				
+				"content_html": "<p>Micro.blog was hacked, much worse than anything I&rsquo;ve experienced before. I took everything down to investigate. I do not currently see evidence that the hackers accessed customer info in Stripe, but I have a call into Stripe to double-check.</p>\n<p>I&rsquo;ll blog a full write-up later. Thanks for your support.</p>\n",
+				"content_text": "Micro.blog was hacked, much worse than anything I've experienced before. I took everything down to investigate. I do not currently see evidence that the hackers accessed customer info in Stripe, but I have a call into Stripe to double-check.\n\nI'll blog a full write-up later. Thanks for your support.\n",
+				"date_published": "2026-12-14T13:25:35-06:00",
+				"url": "https://www.manton.org/2026/12/14/microblog-was-hacked-much-worse.html"
+			},
+			{
 				"id": "http://manton.micro.blog/2026/12/13/great-second-half-and-ot.html",
 				
 				"content_html": "<p>Great second half and OT for the Spurs tonight after being down 24. Amazing game from Gillespie shooting out of his mind. Guess we’ll be seeing more of him this season! Wemby not bad either with 46 points. 🏀</p>\n",
