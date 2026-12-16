@@ -7,6 +7,63 @@
 	"items": [
 		
 			{
+				"id": "http://manton.micro.blog/2026/12/15/wemby-completely-took-over-the.html",
+				
+				"content_html": "<p>Wemby completely took over the game late in the 4th quarter. Fun to watch as I&rsquo;m sitting on the couch with my laptop, resuming security troubleshooting. We also deployed a new server today, running nicely.</p>\n",
+				"content_text": "Wemby completely took over the game late in the 4th quarter. Fun to watch as I'm sitting on the couch with my laptop, resuming security troubleshooting. We also deployed a new server today, running nicely.\n",
+				"date_published": "2026-12-15T21:53:53-06:00",
+				"url": "https://www.manton.org/2026/12/15/wemby-completely-took-over-the.html"
+			},
+			{
+				"id": "http://manton.micro.blog/2026/12/15/for-todays-microblog-photo-challenge.html",
+				
+				"content_html": "<p>For today’s Micro.blog photo challenge prompt, “candles”.</p>\n<img src=\"uploads/2026/afad811b-1951-4945-894a-7a10971d7270.jpg\" width=\"600\" height=\"600\" alt=\"Three ceramic cups with colored interiors, one labeled PEACE, are placed on a dark wooden surface above a shelf of books.\">\n",
+				"content_text": "For today’s Micro.blog photo challenge prompt, “candles”.\n\n<img src=\"uploads/2026/afad811b-1951-4945-894a-7a10971d7270.jpg\" width=\"600\" height=\"600\" alt=\"Three ceramic cups with colored interiors, one labeled PEACE, are placed on a dark wooden surface above a shelf of books.\">\n",
+				"date_published": "2026-12-15T21:28:06-06:00",
+				"url": "https://www.manton.org/2026/12/15/for-todays-microblog-photo-challenge.html",
+				"tags": ["Photos"]
+			},
+			{
+				"id": "http://manton.micro.blog/2026/12/15/fda-grants-approval-for-multicancer.html",
+				
+				"content_html": "<p>FDA grants <a href=\"https://www.cnn.com/2026/12/15/health/fda-first-multicancer-detection-approval\">approval for multi-cancer blood test</a>. Seems like a big deal, even given the current cost and false negatives:</p>\n<blockquote>\n<p>It works by detecting tiny bits of DNA shed by cancer cells. [&hellip;] The company says Galleri can detect a cancer signal from about 100 distinct cancer types and subtypes, many of which are not routinely tested for in adults, with a single blood draw.</p>\n</blockquote>\n",
+				"content_text": "FDA grants [approval for multi-cancer blood test](https://www.cnn.com/2026/12/15/health/fda-first-multicancer-detection-approval). Seems like a big deal, even given the current cost and false negatives:\n\n> It works by detecting tiny bits of DNA shed by cancer cells. [...] The company says Galleri can detect a cancer signal from about 100 distinct cancer types and subtypes, many of which are not routinely tested for in adults, with a single blood draw.\n",
+				"date_published": "2026-12-15T16:42:24-06:00",
+				"url": "https://www.manton.org/2026/12/15/fda-grants-approval-for-multicancer.html"
+			},
+			{
+				"id": "http://manton.micro.blog/2026/12/15/this-is-an-odd-twist.html",
+				
+				"content_html": "<p>This is an odd twist on <a href=\"https://www.kxan.com/news/local/austin/driverless-rental-cars-launch-in-austin-but-theres-a-twist/\">delivering EVs to you remotely</a>. Don’t like the video game aspect of it:</p>\n<blockquote>\n<p>The car can be delivered by a remote driver. Once it arrives, the customer takes control and drives it like a regular car. At the end of their trip, the customer can exit the vehicle and have a remote driver take over again, eliminating the need to find parking.</p>\n</blockquote>\n",
+				"content_text": "This is an odd twist on [delivering EVs to you remotely](https://www.kxan.com/news/local/austin/driverless-rental-cars-launch-in-austin-but-theres-a-twist/). Don’t like the video game aspect of it:\n\n> The car can be delivered by a remote driver. Once it arrives, the customer takes control and drives it like a regular car. At the end of their trip, the customer can exit the vehicle and have a remote driver take over again, eliminating the need to find parking.\n",
+				"date_published": "2026-12-15T15:51:20-06:00",
+				"url": "https://www.manton.org/2026/12/15/this-is-an-odd-twist.html"
+			},
+			{
+				"id": "http://manton.micro.blog/2026/12/15/ive-decided-to-use-this.html",
+				
+				"content_html": "<p>I&rsquo;ve decided to use <a href=\"https://help.micro.blog/t/micro-blog-offline-for-emergency-maintenance/4555/8\">this help center thread</a> as a sort of live-blog with updates on recovering from the hack. There will still be a full write-up on my blog later.</p>\n",
+				"content_text": "I've decided to use [this help center thread](https://help.micro.blog/t/micro-blog-offline-for-emergency-maintenance/4555/8) as a sort of live-blog with updates on recovering from the hack. There will still be a full write-up on my blog later.\n",
+				"date_published": "2026-12-15T11:29:14-06:00",
+				"url": "https://www.manton.org/2026/12/15/ive-decided-to-use-this.html"
+			},
+			{
+				"id": "http://manton.micro.blog/2026/12/15/heres-how-i-think-about.html",
+				
+				"content_html": "<p>Here&rsquo;s how I think about <a href=\"https://openai.com/index/meet-skydive/\">Skydive</a>. If Apple had built this and demoed it live at WWDC, we would be saying it was the best WWDC keynote in the last 15 years. But OpenAI just casually dropped it on a random Monday morning.</p>\n",
+				"content_text": "Here's how I think about [Skydive](https://openai.com/index/meet-skydive/). If Apple had built this and demoed it live at WWDC, we would be saying it was the best WWDC keynote in the last 15 years. But OpenAI just casually dropped it on a random Monday morning.\n",
+				"date_published": "2026-12-15T10:40:00-06:00",
+				"url": "https://www.manton.org/2026/12/15/heres-how-i-think-about.html"
+			},
+			{
+				"id": "http://manton.micro.blog/2026/12/15/ill-be-working-through-hack.html",
+				
+				"content_html": "<p>I&rsquo;ll be working through hack fallout all week. Keep an eye out for updates to our apps. I hope to make time for some fun things too.</p>\n",
+				"content_text": "I'll be working through hack fallout all week. Keep an eye out for updates to our apps. I hope to make time for some fun things too.\n",
+				"date_published": "2026-12-15T10:27:55-06:00",
+				"url": "https://www.manton.org/2026/12/15/ill-be-working-through-hack.html"
+			},
+			{
 				"id": "http://manton.micro.blog/2026/12/14/in-the-future-everyone-will.html",
 				
 				"content_html": "<p>In the future, everyone will be famously hacked for 15 minutes.</p>\n",
@@ -17,8 +74,8 @@
 			{
 				"id": "http://manton.micro.blog/2026/12/14/heading-out-for-dinner-after.html",
 				
-				"content_html": "<p>Heading out for dinner after a long day at the computer. This is a shot of Austin from the highway, for “winter sky” in the photo challenge.</p>\n<img src=\"uploads/2026/e1620cee-a014-426f-8d51-78250b54d9c3.jpg\" width=\"599\" height=\"600\" alt=\"\">\n",
-				"content_text": "Heading out for dinner after a long day at the computer. This is a shot of Austin from the highway, for “winter sky” in the photo challenge.\n\n<img src=\"uploads/2026/e1620cee-a014-426f-8d51-78250b54d9c3.jpg\" width=\"599\" height=\"600\" alt=\"\">\n",
+				"content_html": "<p>Heading out for dinner after a long day at the computer. This is a shot of Austin from the highway, for “winter sky” in the photo challenge.</p>\n<img src=\"https://cdn.uploads.micro.blog/10/2026/e1620cee-a014-426f-8d51-78250b54d9c3.jpg\" width=\"599\" height=\"600\" alt=\"\">\n",
+				"content_text": "Heading out for dinner after a long day at the computer. This is a shot of Austin from the highway, for “winter sky” in the photo challenge.\n\n<img src=\"https://cdn.uploads.micro.blog/10/2026/e1620cee-a014-426f-8d51-78250b54d9c3.jpg\" width=\"599\" height=\"600\" alt=\"\">\n",
 				"date_published": "2026-12-14T17:49:44-06:00",
 				"url": "https://www.manton.org/2026/12/14/heading-out-for-dinner-after.html",
 				"tags": ["Photos"]
@@ -42,8 +99,8 @@
 			{
 				"id": "http://manton.micro.blog/2026/12/13/another-ornament-for-day-of.html",
 				
-				"content_html": "<p>Another ornament for day 6 of the photo challenge, “handmade”. 🎄</p>\n<img src=\"uploads/2026/7b3f5255-d7b6-4a98-a343-a067b5ef81a9.jpg\" width=\"600\" height=\"600\" alt=\"\">\n",
-				"content_text": "Another ornament for day 6 of the photo challenge, “handmade”. 🎄\n\n<img src=\"uploads/2026/7b3f5255-d7b6-4a98-a343-a067b5ef81a9.jpg\" width=\"600\" height=\"600\" alt=\"\">\n",
+				"content_html": "<p>Another ornament for day 6 of the photo challenge, “handmade”. 🎄</p>\n<img src=\"https://cdn.uploads.micro.blog/10/2026/7b3f5255-d7b6-4a98-a343-a067b5ef81a9.jpg\" width=\"600\" height=\"600\" alt=\"\">\n",
+				"content_text": "Another ornament for day 6 of the photo challenge, “handmade”. 🎄\n\n<img src=\"https://cdn.uploads.micro.blog/10/2026/7b3f5255-d7b6-4a98-a343-a067b5ef81a9.jpg\" width=\"600\" height=\"600\" alt=\"\">\n",
 				"date_published": "2026-12-13T20:09:58-06:00",
 				"url": "https://www.manton.org/2026/12/13/another-ornament-for-day-of.html",
 				"tags": ["Photos"]
